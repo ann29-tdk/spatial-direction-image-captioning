@@ -102,7 +102,7 @@ The first round of trials in Table 3 ran with an earlier version of `train.py` t
 
 `CITATION.cff` holds the reference in machine-readable form.
 
-A. K. Thakur and R. Mehta, A study of spatial direction in image captioning: evaluation of signed geometric attention and layout contrast in the object relation transformer: code and results, version 1.0.0, 2026.
+A. K. Thakur and R. Mehta, A study of spatial direction in image captioning: evaluation of signed geometric attention and layout contrast in the object relation transformer: code and results, version 1.0.0, Zenodo, 2026, https://doi.org/10.5281/zenodo.25692360.
 
 Users of the photographs please also cite Kamath et al., What's "up" with vision-language models? Investigating their struggle with spatial reasoning, EMNLP 2023, https://doi.org/10.18653/v1/2023.emnlp-main.568.
 

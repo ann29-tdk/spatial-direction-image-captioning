@@ -4,6 +4,7 @@ title: "A study of spatial direction in image captioning: evaluation of signed g
 abstract: "Code, printed outputs, result tables and figures of the paper A study of spatial direction in image captioning: evaluation of signed geometric attention and layout contrast in the object relation transformer. The repository contains the Kaggle notebooks, the encoder variants, the training with the counterfactual layout contrast, the tests of direction, the metric study and every number behind the tables and figures."
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25692360
 date-released: 2026-12-27
 license: MIT
 repository-code: https://github.com/ann29-tdk/spatial-direction-image-captioning
