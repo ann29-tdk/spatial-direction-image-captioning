@@ -1,0 +1,22 @@
+Block,Model,Visual features,BLEU-1,BLEU-4,METEOR,ROUGE-L,CIDEr-D,SPICE,Source
+"Decoder trained on COCO, region features",Up-Down,regions,79.8,36.3,27.7,56.9,120.1,21.4,https://doi.org/10.1109/CVPR.2018.00636
+"Decoder trained on COCO, region features",GCN-LSTM,regions,80.5,38.2,28.5,58.3,127.6,22.0,https://doi.org/10.1007/978-3-030-01264-9_42
+"Decoder trained on COCO, region features",ORT,regions,80.5,38.6,28.7,58.4,128.3,22.6,
+"Decoder trained on COCO, region features",AoANet,regions,80.2,38.9,29.2,58.8,129.8,22.4,https://doi.org/10.1109/ICCV.2019.00473
+"Decoder trained on COCO, region features",Meshed-memory,regions,80.8,39.1,29.2,58.6,131.2,22.6,https://doi.org/10.1109/CVPR42600.2020.01059
+"Decoder trained on COCO, region features",X-LAN,regions,80.8,39.5,29.5,59.2,132.0,23.4,https://doi.org/10.1109/CVPR42600.2020.01098
+"Decoder trained on COCO, region features",X-Transformer,regions,80.9,39.7,29.5,59.1,132.8,23.4,https://doi.org/10.1109/CVPR42600.2020.01098
+"Decoder trained on COCO, region features",DRT,regions,81.7,40.4,29.5,59.3,133.2,23.3,https://doi.org/10.1145/3474085.3475607
+"Decoder trained on COCO, region features",DLCT,"regions, grid",81.4,39.8,29.5,59.1,133.8,23.0,https://doi.org/10.1609/aaai.v35i3.16328
+"Decoder trained on COCO, region features",VRST,"regions, grid",82.6,40.6,30.0,60.0,138.9,23.7,https://doi.org/10.1038/s41598-025-28290-1
+"Decoder trained on COCO, later features",Transformer,CLIP ViT-L/14,83.4,42.0,30.0,60.6,140.3,23.5,https://doi.org/10.1109/ICCV51070.2023.00282
+"Decoder trained on COCO, later features",CaMEL,CLIP,82.8,41.3,30.2,60.1,140.6,23.9,https://doi.org/10.1109/ICPR56361.2022.9955644
+"Decoder trained on COCO, later features",PMA-Net,CLIP ViT-L/14,83.8,43.0,30.6,61.1,144.1,24.0,https://doi.org/10.1109/ICCV51070.2023.00282
+"Decoder trained on COCO, later features",PTSN,"Swin-L, fine-tuned",83.6,41.7,30.4,60.2,144.2,23.7,https://doi.org/10.1145/3503161.3548024
+"Decoder trained on COCO, later features",GRIT,"both, fine-tuned",84.2,42.4,30.6,60.7,144.2,24.3,https://doi.org/10.1007/978-3-031-20059-5_10
+"Decoder trained on COCO, later features",CSA-Net,"regions, prompts",,,,,145.2,,https://doi.org/10.1109/TCSVT.2023.3343520
+This work,"ORT, this work","SigLIP 2, both",84.6,43.3,30.9,61.6,148.2,24.8,
+This work,"Signed + CLC, this work","SigLIP 2, both",84.4,43.0,31.3,61.7,149.3,25.4,
+Decoder pretrained on web data,GIT,0.8 billion pairs,,44.1,32.2,,151.1,26.3,
+Decoder pretrained on web data,OFA,20 million pairs,,44.9,32.5,,154.9,26.6,
+Decoder pretrained on web data,mPLUG,14 million pairs,,46.5,32.0,,155.1,26.0,https://doi.org/10.18653/v1/2022.emnlp-main.488

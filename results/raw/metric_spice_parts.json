@@ -1,0 +1,50 @@
+{
+ "All": {
+  "mean": {
+   "original": 22.41,
+   "synonym": 21.75,
+   "reversed": 21.55,
+   "wrong object": 13.93
+  },
+  "direction": [
+   0.0,
+   -0.08,
+   0.09
+  ],
+  "object": -8.49,
+  "no_loss": 79.4,
+  "under5": 84.4
+ },
+ "Relation": {
+  "mean": {
+   "original": 3.58,
+   "synonym": 2.98,
+   "reversed": 2.8,
+   "wrong object": 1.15
+  },
+  "direction": [
+   -0.05,
+   -0.15,
+   0.05
+  ],
+  "object": -2.43,
+  "no_loss": 96.1,
+  "under5": 96.4
+ },
+ "Object": {
+  "mean": {
+   "original": 41.64,
+   "synonym": 41.23,
+   "reversed": 40.92,
+   "wrong object": 27.18
+  },
+  "direction": [
+   0.0,
+   -0.12,
+   0.13
+  ],
+  "object": -14.46,
+  "no_loss": 83.3,
+  "under5": 85.2
+ }
+}

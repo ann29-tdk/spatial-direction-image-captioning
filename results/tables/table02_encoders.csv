@@ -1,0 +1,7 @@
+Encoder,Pair geometry,Gate,Readout,Reflection-invariant
+None,no boxes,no,no,yes
+Unsigned gate (ORT),logarithms of absolute distances,yes,no,yes
+Unsigned,logarithms of absolute distances,yes,yes,yes
+Eight directions,logarithms of absolute distances and angle sector,yes,yes,no
+Signed gate,signed displacements,yes,no,no
+Signed,signed displacements,yes,yes,no

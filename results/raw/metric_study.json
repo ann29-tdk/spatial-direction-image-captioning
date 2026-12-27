@@ -1,0 +1,100 @@
+{
+ "BLEU-4": {
+  "mean": {
+   "original": 20.59,
+   "synonym": 15.8,
+   "reversed": 15.38,
+   "wrong object": 15.04
+  }
+ },
+ "ROUGE-L": {
+  "mean": {
+   "original": 49.42,
+   "synonym": 46.04,
+   "reversed": 45.7,
+   "wrong object": 42.78
+  },
+  "direction": [
+   -0.22,
+   -0.31,
+   -0.14
+  ],
+  "object": -6.65,
+  "no loss when reversed": 53.4
+ },
+ "METEOR": {
+  "mean": {
+   "original": 26.35,
+   "synonym": 24.85,
+   "reversed": 23.93,
+   "wrong object": 20.48
+  },
+  "direction": [
+   -0.76,
+   -0.93,
+   -0.6
+  ],
+  "object": -5.87,
+  "no loss when reversed": 34.7
+ },
+ "CIDEr-D": {
+  "mean": {
+   "original": 98.15,
+   "synonym": 81.92,
+   "reversed": 82.92,
+   "wrong object": 62.69
+  },
+  "direction": [
+   -0.56,
+   -0.94,
+   -0.22
+  ],
+  "object": -35.46,
+  "no loss when reversed": 18.77
+ },
+ "SPICE": {
+  "mean": {
+   "original": 22.41,
+   "synonym": 21.75,
+   "reversed": 21.55,
+   "wrong object": 13.93
+  },
+  "direction": [
+   0.0,
+   -0.08,
+   0.09
+  ],
+  "object": -8.49,
+  "no loss when reversed": 79.4
+ },
+ "CLIP-S": {
+  "mean": {
+   "original": 77.39,
+   "synonym": 77.67,
+   "reversed": 76.97,
+   "wrong object": 67.84
+  },
+  "direction": [
+   -0.63,
+   -0.74,
+   -0.52
+  ],
+  "object": -9.55,
+  "no loss when reversed": 42.0
+ },
+ "RefCLIP-S": {
+  "mean": {
+   "original": 81.87,
+   "synonym": 82.01,
+   "reversed": 81.37,
+   "wrong object": 71.76
+  },
+  "direction": [
+   -0.61,
+   -0.7,
+   -0.52
+  ],
+  "object": -10.11,
+  "no loss when reversed": 39.37
+ }
+}

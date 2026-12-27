@@ -1,0 +1,323 @@
+model,reference,measure,difference,low,high,file
+f_signed_c_rl_test,f_ort_rl_test,CIDEr-D,1.02,0.36,1.67,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_rl_test,METEOR,0.39,0.26,0.53,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_rl_test,ROUGE-L,0.13,-0.03,0.29,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_rl_test,human,28.60,26.38,30.97,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_rl_test,boxes_vertical_seen,40.98,37.73,44.11,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_rl_test,boxes_horizontal_seen,47.25,44.63,49.68,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_rl_test,boxes_vertical_unseen,19.52,15.78,23.32,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_rl_test,boxes_horizontal_unseen,40.71,38.32,43.07,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_rl_test,vsr_held_out,24.24,16.09,31.99,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_rl_test,vsr_all,22.10,20.14,23.99,4_analysis_models.txt
+f_signed_c_rl_test,f_signed_rl_test,CIDEr-D,-0.05,-0.68,0.61,4_analysis_models.txt
+f_signed_c_rl_test,f_signed_rl_test,METEOR,0.08,-0.05,0.22,4_analysis_models.txt
+f_signed_c_rl_test,f_signed_rl_test,ROUGE-L,-0.01,-0.17,0.15,4_analysis_models.txt
+f_signed_c_rl_test,f_signed_rl_test,human,21.67,19.76,23.59,4_analysis_models.txt
+f_signed_c_rl_test,f_signed_rl_test,boxes_vertical_seen,38.30,34.74,41.82,4_analysis_models.txt
+f_signed_c_rl_test,f_signed_rl_test,boxes_horizontal_seen,46.37,43.76,48.78,4_analysis_models.txt
+f_signed_c_rl_test,f_signed_rl_test,boxes_vertical_unseen,16.36,11.79,21.27,4_analysis_models.txt
+f_signed_c_rl_test,f_signed_rl_test,boxes_horizontal_unseen,40.98,38.55,43.48,4_analysis_models.txt
+f_signed_c_rl_test,f_signed_rl_test,vsr_held_out,26.45,17.78,34.72,4_analysis_models.txt
+f_signed_c_rl_test,f_signed_rl_test,vsr_all,23.79,21.75,25.96,4_analysis_models.txt
+f_ort_c_rl_test,f_ort_rl_test,CIDEr-D,1.93,1.30,2.56,4_analysis_models.txt
+f_ort_c_rl_test,f_ort_rl_test,METEOR,0.44,0.30,0.59,4_analysis_models.txt
+f_ort_c_rl_test,f_ort_rl_test,ROUGE-L,0.39,0.22,0.55,4_analysis_models.txt
+f_ort_c_rl_test,f_ort_rl_test,human,-22.89,-25.63,-20.05,4_analysis_models.txt
+f_ort_c_rl_test,f_ort_rl_test,boxes_vertical_seen,-6.37,-10.70,-2.17,4_analysis_models.txt
+f_ort_c_rl_test,f_ort_rl_test,boxes_horizontal_seen,-0.08,-2.87,2.50,4_analysis_models.txt
+f_ort_c_rl_test,f_ort_rl_test,boxes_vertical_unseen,0.94,-2.99,4.81,4_analysis_models.txt
+f_ort_c_rl_test,f_ort_rl_test,boxes_horizontal_unseen,-0.08,-2.42,2.45,4_analysis_models.txt
+f_ort_c_rl_test,f_ort_rl_test,vsr_held_out,-3.58,-10.72,3.89,4_analysis_models.txt
+f_ort_c_rl_test,f_ort_rl_test,vsr_all,-4.91,-6.85,-3.06,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_c_rl_test,CIDEr-D,-0.91,-1.62,-0.24,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_c_rl_test,METEOR,-0.05,-0.19,0.10,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_c_rl_test,ROUGE-L,-0.26,-0.42,-0.09,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_c_rl_test,human,51.50,49.52,53.47,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_c_rl_test,boxes_vertical_seen,47.35,44.42,50.42,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_c_rl_test,boxes_horizontal_seen,47.32,44.90,49.62,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_c_rl_test,boxes_vertical_unseen,18.58,13.48,23.78,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_c_rl_test,boxes_horizontal_unseen,40.78,38.49,43.13,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_c_rl_test,vsr_held_out,27.82,20.28,35.48,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_c_rl_test,vsr_all,27.01,25.10,28.98,4_analysis_models.txt
+f_signed_rl_test,f_ort_rl_test,CIDEr-D,1.07,0.42,1.70,4_analysis_models.txt
+f_signed_rl_test,f_ort_rl_test,METEOR,0.31,0.19,0.44,4_analysis_models.txt
+f_signed_rl_test,f_ort_rl_test,ROUGE-L,0.14,-0.02,0.30,4_analysis_models.txt
+f_signed_rl_test,f_ort_rl_test,human,6.93,5.30,8.70,4_analysis_models.txt
+f_signed_rl_test,f_ort_rl_test,boxes_vertical_seen,2.68,-0.60,5.91,4_analysis_models.txt
+f_signed_rl_test,f_ort_rl_test,boxes_horizontal_seen,0.87,-1.44,3.20,4_analysis_models.txt
+f_signed_rl_test,f_ort_rl_test,boxes_vertical_unseen,3.15,-0.39,6.90,4_analysis_models.txt
+f_signed_rl_test,f_ort_rl_test,boxes_horizontal_unseen,-0.28,-2.88,2.38,4_analysis_models.txt
+f_signed_rl_test,f_ort_rl_test,vsr_held_out,-2.20,-9.12,4.52,4_analysis_models.txt
+f_signed_rl_test,f_ort_rl_test,vsr_all,-1.69,-3.36,0.06,4_analysis_models.txt
+f_ort_rl_test,f_none_rl_test,CIDEr-D,7.76,6.65,8.81,4_analysis_models.txt
+f_ort_rl_test,f_none_rl_test,METEOR,1.48,1.27,1.70,4_analysis_models.txt
+f_ort_rl_test,f_none_rl_test,ROUGE-L,0.72,0.47,0.97,4_analysis_models.txt
+f_ort_rl_test,f_none_rl_test,human,4.54,1.98,6.96,4_analysis_models.txt
+f_ort_rl_test,f_none_rl_test,boxes_vertical_seen,0.80,-3.86,5.22,4_analysis_models.txt
+f_ort_rl_test,f_none_rl_test,boxes_horizontal_seen,0.28,-2.96,3.65,4_analysis_models.txt
+f_ort_rl_test,f_none_rl_test,boxes_vertical_unseen,5.57,0.94,10.42,4_analysis_models.txt
+f_ort_rl_test,f_none_rl_test,boxes_horizontal_unseen,3.29,-1.05,7.51,4_analysis_models.txt
+f_ort_rl_test,f_none_rl_test,vsr_held_out,-0.28,-9.19,8.40,4_analysis_models.txt
+f_ort_rl_test,f_none_rl_test,vsr_all,-1.55,-3.79,0.87,4_analysis_models.txt
+f_signed_c_test,f_ort_test,CIDEr-D,0.35,-0.48,1.13,4_analysis_models.txt
+f_signed_c_test,f_ort_test,METEOR,0.06,-0.13,0.24,4_analysis_models.txt
+f_signed_c_test,f_ort_test,ROUGE-L,0.17,-0.03,0.37,4_analysis_models.txt
+f_signed_c_test,f_ort_test,human,1.28,0.60,2.02,4_analysis_models.txt
+f_signed_c_test,f_ort_test,boxes_vertical_seen,32.13,28.56,35.78,4_analysis_models.txt
+f_signed_c_test,f_ort_test,boxes_horizontal_seen,48.71,45.47,51.99,4_analysis_models.txt
+f_signed_c_test,f_ort_test,boxes_vertical_unseen,21.40,18.23,24.55,4_analysis_models.txt
+f_signed_c_test,f_ort_test,boxes_horizontal_unseen,42.57,40.18,44.94,4_analysis_models.txt
+f_signed_c_test,f_ort_test,vsr_held_out,17.08,10.36,23.61,4_analysis_models.txt
+f_signed_c_test,f_ort_test,vsr_all,15.22,13.57,16.97,4_analysis_models.txt
+f_signed_c_test,f_signed_test,CIDEr-D,-0.14,-0.80,0.46,4_analysis_models.txt
+f_signed_c_test,f_signed_test,METEOR,-0.10,-0.25,0.04,4_analysis_models.txt
+f_signed_c_test,f_signed_test,ROUGE-L,-0.04,-0.20,0.12,4_analysis_models.txt
+f_signed_c_test,f_signed_test,human,1.09,0.39,1.83,4_analysis_models.txt
+f_signed_c_test,f_signed_test,boxes_vertical_seen,29.11,25.49,32.66,4_analysis_models.txt
+f_signed_c_test,f_signed_test,boxes_horizontal_seen,48.79,45.67,51.75,4_analysis_models.txt
+f_signed_c_test,f_signed_test,boxes_vertical_unseen,23.61,20.14,27.07,4_analysis_models.txt
+f_signed_c_test,f_signed_test,boxes_horizontal_unseen,44.55,41.87,47.04,4_analysis_models.txt
+f_signed_c_test,f_signed_test,vsr_held_out,11.85,5.98,17.95,4_analysis_models.txt
+f_signed_c_test,f_signed_test,vsr_all,15.79,14.17,17.56,4_analysis_models.txt
+f_ort_c_test,f_ort_test,CIDEr-D,2.15,1.42,2.90,4_analysis_models.txt
+f_ort_c_test,f_ort_test,METEOR,-0.02,-0.23,0.16,4_analysis_models.txt
+f_ort_c_test,f_ort_test,ROUGE-L,0.42,0.23,0.60,4_analysis_models.txt
+f_ort_c_test,f_ort_test,human,-35.92,-37.94,-33.92,4_analysis_models.txt
+f_ort_c_test,f_ort_test,boxes_vertical_seen,-12.54,-16.98,-7.78,4_analysis_models.txt
+f_ort_c_test,f_ort_test,boxes_horizontal_seen,3.21,-0.38,6.84,4_analysis_models.txt
+f_ort_c_test,f_ort_test,boxes_vertical_unseen,-7.24,-10.63,-3.99,4_analysis_models.txt
+f_ort_c_test,f_ort_test,boxes_horizontal_unseen,-0.59,-2.97,1.80,4_analysis_models.txt
+f_ort_c_test,f_ort_test,vsr_held_out,0.00,-5.01,5.00,4_analysis_models.txt
+f_ort_c_test,f_ort_test,vsr_all,-3.41,-4.82,-2.02,4_analysis_models.txt
+f_signed_c_test,f_ort_c_test,CIDEr-D,-1.80,-2.63,-0.97,4_analysis_models.txt
+f_signed_c_test,f_ort_c_test,METEOR,0.08,-0.12,0.28,4_analysis_models.txt
+f_signed_c_test,f_ort_c_test,ROUGE-L,-0.24,-0.46,-0.03,4_analysis_models.txt
+f_signed_c_test,f_ort_c_test,human,37.19,35.20,39.22,4_analysis_models.txt
+f_signed_c_test,f_ort_c_test,boxes_vertical_seen,44.67,41.84,47.48,4_analysis_models.txt
+f_signed_c_test,f_ort_c_test,boxes_horizontal_seen,45.50,42.99,47.74,4_analysis_models.txt
+f_signed_c_test,f_ort_c_test,boxes_vertical_unseen,28.64,25.20,31.91,4_analysis_models.txt
+f_signed_c_test,f_ort_c_test,boxes_horizontal_unseen,43.16,40.61,45.63,4_analysis_models.txt
+f_signed_c_test,f_ort_c_test,vsr_held_out,17.08,11.11,22.85,4_analysis_models.txt
+f_signed_c_test,f_ort_c_test,vsr_all,18.63,16.90,20.40,4_analysis_models.txt
+f_signed_test,f_ort_test,CIDEr-D,0.49,-0.32,1.28,4_analysis_models.txt
+f_signed_test,f_ort_test,METEOR,0.16,-0.02,0.34,4_analysis_models.txt
+f_signed_test,f_ort_test,ROUGE-L,0.21,0.01,0.40,4_analysis_models.txt
+f_signed_test,f_ort_test,human,0.19,-0.33,0.73,4_analysis_models.txt
+f_signed_test,f_ort_test,boxes_vertical_seen,3.02,0.46,5.82,4_analysis_models.txt
+f_signed_test,f_ort_test,boxes_horizontal_seen,-0.08,-1.75,1.61,4_analysis_models.txt
+f_signed_test,f_ort_test,boxes_vertical_unseen,-2.21,-4.65,0.19,4_analysis_models.txt
+f_signed_test,f_ort_test,boxes_horizontal_unseen,-1.98,-4.79,0.90,4_analysis_models.txt
+f_signed_test,f_ort_test,vsr_held_out,5.23,-0.26,10.06,4_analysis_models.txt
+f_signed_test,f_ort_test,vsr_all,-0.58,-1.76,0.59,4_analysis_models.txt
+f_ort_test,f_none_test,CIDEr-D,-0.57,-1.69,0.54,4_analysis_models.txt
+f_ort_test,f_none_test,METEOR,0.04,-0.22,0.29,4_analysis_models.txt
+f_ort_test,f_none_test,ROUGE-L,0.02,-0.27,0.29,4_analysis_models.txt
+f_ort_test,f_none_test,human,0.38,-0.40,1.23,4_analysis_models.txt
+f_ort_test,f_none_test,boxes_vertical_seen,-0.87,-4.54,2.90,4_analysis_models.txt
+f_ort_test,f_none_test,boxes_horizontal_seen,0.04,-1.47,1.53,4_analysis_models.txt
+f_ort_test,f_none_test,boxes_vertical_unseen,4.90,1.31,8.51,4_analysis_models.txt
+f_ort_test,f_none_test,boxes_horizontal_unseen,0.20,-3.68,4.03,4_analysis_models.txt
+f_ort_test,f_none_test,vsr_held_out,-4.13,-9.87,1.90,4_analysis_models.txt
+f_ort_test,f_none_test,vsr_all,0.81,-0.70,2.39,4_analysis_models.txt
+f_signed_c_ensemble,f_ort_ensemble,CIDEr-D,1.26,0.32,2.22,4_analysis_models.txt
+f_signed_c_ensemble,f_ort_ensemble,METEOR,0.29,0.07,0.50,4_analysis_models.txt
+f_signed_c_ensemble,f_ort_ensemble,ROUGE-L,0.05,-0.18,0.29,4_analysis_models.txt
+f_signed_c_ensemble,f_ort_ensemble,human,32.46,29.80,35.28,4_analysis_models.txt
+f_signed_c_ensemble,f_ort_ensemble,boxes_vertical_seen,38.43,33.89,43.19,4_analysis_models.txt
+f_signed_c_ensemble,f_ort_ensemble,boxes_horizontal_seen,48.75,45.10,52.34,4_analysis_models.txt
+f_signed_c_ensemble,f_ort_ensemble,boxes_vertical_unseen,17.51,11.87,23.47,4_analysis_models.txt
+f_signed_c_ensemble,f_ort_ensemble,boxes_horizontal_unseen,44.47,41.03,47.87,4_analysis_models.txt
+f_signed_c_ensemble,f_ort_ensemble,vsr_held_out,25.62,14.75,35.25,4_analysis_models.txt
+f_signed_c_ensemble,f_ort_ensemble,vsr_all,21.85,19.13,24.44,4_analysis_models.txt
+m_signed_c_test,m_ort_test,CIDEr-D,1.61,0.80,2.50,4_analysis_models.txt
+m_signed_c_test,m_ort_test,METEOR,0.32,0.14,0.52,4_analysis_models.txt
+m_signed_c_test,m_ort_test,ROUGE-L,0.38,0.16,0.60,4_analysis_models.txt
+m_signed_c_test,m_ort_test,human,-2.45,-3.94,-0.94,4_analysis_models.txt
+m_signed_c_test,m_ort_test,boxes_vertical_seen,33.00,29.05,37.29,4_analysis_models.txt
+m_signed_c_test,m_ort_test,boxes_horizontal_seen,46.45,43.26,49.56,4_analysis_models.txt
+m_signed_c_test,m_ort_test,boxes_vertical_unseen,25.89,22.06,29.56,4_analysis_models.txt
+m_signed_c_test,m_ort_test,boxes_horizontal_unseen,37.85,35.01,40.60,4_analysis_models.txt
+m_signed_c_test,m_ort_test,vsr_held_out,13.22,6.60,20.28,4_analysis_models.txt
+m_signed_c_test,m_ort_test,vsr_all,12.73,10.96,14.59,4_analysis_models.txt
+m_signed_c_test,m_signed_test,CIDEr-D,-0.27,-0.99,0.45,4_analysis_models.txt
+m_signed_c_test,m_signed_test,METEOR,-0.06,-0.22,0.09,4_analysis_models.txt
+m_signed_c_test,m_signed_test,ROUGE-L,0.02,-0.15,0.20,4_analysis_models.txt
+m_signed_c_test,m_signed_test,human,-2.94,-4.36,-1.45,4_analysis_models.txt
+m_signed_c_test,m_signed_test,boxes_vertical_seen,26.36,22.95,29.82,4_analysis_models.txt
+m_signed_c_test,m_signed_test,boxes_horizontal_seen,43.48,40.55,46.47,4_analysis_models.txt
+m_signed_c_test,m_signed_test,boxes_vertical_unseen,20.19,16.95,23.30,4_analysis_models.txt
+m_signed_c_test,m_signed_test,boxes_horizontal_unseen,36.15,33.10,39.04,4_analysis_models.txt
+m_signed_c_test,m_signed_test,vsr_held_out,9.37,3.25,16.25,4_analysis_models.txt
+m_signed_c_test,m_signed_test,vsr_all,10.08,8.51,11.72,4_analysis_models.txt
+m_signed_c_test,m_signed_t_test,CIDEr-D,0.74,0.05,1.38,4_analysis_models.txt
+m_signed_c_test,m_signed_t_test,METEOR,0.20,0.04,0.34,4_analysis_models.txt
+m_signed_c_test,m_signed_t_test,ROUGE-L,0.18,0.01,0.35,4_analysis_models.txt
+m_signed_c_test,m_signed_t_test,human,-5.08,-6.44,-3.82,4_analysis_models.txt
+m_signed_c_test,m_signed_t_test,boxes_vertical_seen,0.67,-0.58,1.90,4_analysis_models.txt
+m_signed_c_test,m_signed_t_test,boxes_horizontal_seen,6.86,5.48,8.24,4_analysis_models.txt
+m_signed_c_test,m_signed_t_test,boxes_vertical_unseen,3.02,1.04,5.08,4_analysis_models.txt
+m_signed_c_test,m_signed_t_test,boxes_horizontal_unseen,6.30,4.54,8.06,4_analysis_models.txt
+m_signed_c_test,m_signed_t_test,vsr_held_out,3.31,-0.00,7.00,4_analysis_models.txt
+m_signed_c_test,m_signed_t_test,vsr_all,1.02,-0.02,2.03,4_analysis_models.txt
+m_signed_c_test,m_discrete_c_test,CIDEr-D,0.37,-0.39,1.13,4_analysis_models.txt
+m_signed_c_test,m_discrete_c_test,METEOR,0.10,-0.06,0.28,4_analysis_models.txt
+m_signed_c_test,m_discrete_c_test,ROUGE-L,0.05,-0.15,0.24,4_analysis_models.txt
+m_signed_c_test,m_discrete_c_test,human,-0.19,-1.07,0.72,4_analysis_models.txt
+m_signed_c_test,m_discrete_c_test,boxes_vertical_seen,-0.60,-1.39,0.20,4_analysis_models.txt
+m_signed_c_test,m_discrete_c_test,boxes_horizontal_seen,1.82,0.86,2.80,4_analysis_models.txt
+m_signed_c_test,m_discrete_c_test,boxes_vertical_unseen,0.60,-1.17,2.48,4_analysis_models.txt
+m_signed_c_test,m_discrete_c_test,boxes_horizontal_unseen,6.38,4.44,8.34,4_analysis_models.txt
+m_signed_c_test,m_discrete_c_test,vsr_held_out,3.03,-0.54,6.78,4_analysis_models.txt
+m_signed_c_test,m_discrete_c_test,vsr_all,-1.57,-2.56,-0.60,4_analysis_models.txt
+m_signed_c_test,m_gate_c_test,CIDEr-D,1.54,0.67,2.44,4_analysis_models.txt
+m_signed_c_test,m_gate_c_test,METEOR,0.39,0.21,0.59,4_analysis_models.txt
+m_signed_c_test,m_gate_c_test,ROUGE-L,0.42,0.20,0.64,4_analysis_models.txt
+m_signed_c_test,m_gate_c_test,human,3.92,2.49,5.43,4_analysis_models.txt
+m_signed_c_test,m_gate_c_test,boxes_vertical_seen,14.49,11.77,17.39,4_analysis_models.txt
+m_signed_c_test,m_gate_c_test,boxes_horizontal_seen,43.88,41.20,46.45,4_analysis_models.txt
+m_signed_c_test,m_gate_c_test,boxes_vertical_unseen,32.39,28.97,36.17,4_analysis_models.txt
+m_signed_c_test,m_gate_c_test,boxes_horizontal_unseen,35.59,33.13,37.85,4_analysis_models.txt
+m_signed_c_test,m_gate_c_test,vsr_held_out,12.40,6.23,19.01,4_analysis_models.txt
+m_signed_c_test,m_gate_c_test,vsr_all,9.64,8.08,11.24,4_analysis_models.txt
+m_signed_test,m_ort_test,CIDEr-D,1.89,1.09,2.73,4_analysis_models.txt
+m_signed_test,m_ort_test,METEOR,0.38,0.19,0.57,4_analysis_models.txt
+m_signed_test,m_ort_test,ROUGE-L,0.35,0.14,0.56,4_analysis_models.txt
+m_signed_test,m_ort_test,human,0.49,-0.14,1.17,4_analysis_models.txt
+m_signed_test,m_ort_test,boxes_vertical_seen,6.64,4.15,9.51,4_analysis_models.txt
+m_signed_test,m_ort_test,boxes_horizontal_seen,2.97,0.81,5.05,4_analysis_models.txt
+m_signed_test,m_ort_test,boxes_vertical_unseen,5.70,3.26,8.25,4_analysis_models.txt
+m_signed_test,m_ort_test,boxes_horizontal_unseen,1.70,-0.81,4.29,4_analysis_models.txt
+m_signed_test,m_ort_test,vsr_held_out,3.86,-1.41,8.79,4_analysis_models.txt
+m_signed_test,m_ort_test,vsr_all,2.65,1.33,3.92,4_analysis_models.txt
+m_signed_test,m_unsigned_test,CIDEr-D,0.28,-0.42,0.98,4_analysis_models.txt
+m_signed_test,m_unsigned_test,METEOR,0.13,-0.03,0.29,4_analysis_models.txt
+m_signed_test,m_unsigned_test,ROUGE-L,0.03,-0.16,0.21,4_analysis_models.txt
+m_signed_test,m_unsigned_test,human,0.16,-0.39,0.69,4_analysis_models.txt
+m_signed_test,m_unsigned_test,boxes_vertical_seen,6.51,4.52,8.79,4_analysis_models.txt
+m_signed_test,m_unsigned_test,boxes_horizontal_seen,2.54,0.86,4.13,4_analysis_models.txt
+m_signed_test,m_unsigned_test,boxes_vertical_unseen,2.95,0.79,5.11,4_analysis_models.txt
+m_signed_test,m_unsigned_test,boxes_horizontal_unseen,-0.36,-2.37,1.79,4_analysis_models.txt
+m_signed_test,m_unsigned_test,vsr_held_out,0.28,-3.39,3.87,4_analysis_models.txt
+m_signed_test,m_unsigned_test,vsr_all,0.92,-0.06,1.91,4_analysis_models.txt
+m_unsigned_test,m_ort_test,CIDEr-D,1.61,0.84,2.43,4_analysis_models.txt
+m_unsigned_test,m_ort_test,METEOR,0.25,0.07,0.43,4_analysis_models.txt
+m_unsigned_test,m_ort_test,ROUGE-L,0.33,0.12,0.54,4_analysis_models.txt
+m_unsigned_test,m_ort_test,human,0.33,-0.35,1.04,4_analysis_models.txt
+m_unsigned_test,m_ort_test,boxes_vertical_seen,0.13,-2.23,2.69,4_analysis_models.txt
+m_unsigned_test,m_ort_test,boxes_horizontal_seen,0.44,-1.38,2.21,4_analysis_models.txt
+m_unsigned_test,m_ort_test,boxes_vertical_unseen,2.75,0.45,5.18,4_analysis_models.txt
+m_unsigned_test,m_ort_test,boxes_horizontal_unseen,2.06,-0.28,4.51,4_analysis_models.txt
+m_unsigned_test,m_ort_test,vsr_held_out,3.58,-0.77,7.84,4_analysis_models.txt
+m_unsigned_test,m_ort_test,vsr_all,1.73,0.52,2.93,4_analysis_models.txt
+m_ort_test,m_none_test,CIDEr-D,0.33,-0.47,1.13,4_analysis_models.txt
+m_ort_test,m_none_test,METEOR,0.04,-0.13,0.23,4_analysis_models.txt
+m_ort_test,m_none_test,ROUGE-L,0.05,-0.16,0.25,4_analysis_models.txt
+m_ort_test,m_none_test,human,-0.00,-0.60,0.59,4_analysis_models.txt
+m_ort_test,m_none_test,boxes_vertical_seen,0.87,-1.43,3.03,4_analysis_models.txt
+m_ort_test,m_none_test,boxes_horizontal_seen,-1.55,-3.08,0.04,4_analysis_models.txt
+m_ort_test,m_none_test,boxes_vertical_unseen,-2.68,-5.14,-0.21,4_analysis_models.txt
+m_ort_test,m_none_test,boxes_horizontal_unseen,-1.43,-3.60,0.73,4_analysis_models.txt
+m_ort_test,m_none_test,vsr_held_out,-0.28,-4.64,4.06,4_analysis_models.txt
+m_ort_test,m_none_test,vsr_all,-1.48,-2.65,-0.32,4_analysis_models.txt
+m_ort_c_test,m_ort_test,CIDEr-D,1.23,0.48,1.97,4_analysis_models.txt
+m_ort_c_test,m_ort_test,METEOR,-0.06,-0.23,0.12,4_analysis_models.txt
+m_ort_c_test,m_ort_test,ROUGE-L,0.09,-0.10,0.29,4_analysis_models.txt
+m_ort_c_test,m_ort_test,human,-33.85,-35.83,-31.90,4_analysis_models.txt
+m_ort_c_test,m_ort_test,boxes_vertical_seen,-10.80,-15.23,-6.17,4_analysis_models.txt
+m_ort_c_test,m_ort_test,boxes_horizontal_seen,3.45,0.00,6.78,4_analysis_models.txt
+m_ort_c_test,m_ort_test,boxes_vertical_unseen,-7.18,-10.61,-3.62,4_analysis_models.txt
+m_ort_c_test,m_ort_test,boxes_horizontal_unseen,2.58,0.39,4.73,4_analysis_models.txt
+m_ort_c_test,m_ort_test,vsr_held_out,-1.38,-7.05,3.94,4_analysis_models.txt
+m_ort_c_test,m_ort_test,vsr_all,-1.74,-2.99,-0.39,4_analysis_models.txt
+m_none_c_test,m_none_test,CIDEr-D,1.14,0.41,1.84,4_analysis_models.txt
+m_none_c_test,m_none_test,METEOR,-0.06,-0.24,0.10,4_analysis_models.txt
+m_none_c_test,m_none_test,ROUGE-L,0.20,0.01,0.39,4_analysis_models.txt
+m_none_c_test,m_none_test,human,-32.35,-34.26,-30.36,4_analysis_models.txt
+m_none_c_test,m_none_test,boxes_vertical_seen,-13.75,-18.21,-8.98,4_analysis_models.txt
+m_none_c_test,m_none_test,boxes_horizontal_seen,0.40,-2.57,3.35,4_analysis_models.txt
+m_none_c_test,m_none_test,boxes_vertical_unseen,-9.12,-12.98,-5.20,4_analysis_models.txt
+m_none_c_test,m_none_test,boxes_horizontal_unseen,0.91,-1.34,3.10,4_analysis_models.txt
+m_none_c_test,m_none_test,vsr_held_out,-4.96,-10.45,0.27,4_analysis_models.txt
+m_none_c_test,m_none_test,vsr_all,-4.03,-5.47,-2.65,4_analysis_models.txt
+m_unsigned_c_test,m_unsigned_test,CIDEr-D,1.02,0.25,1.74,4_analysis_models.txt
+m_unsigned_c_test,m_unsigned_test,METEOR,-0.03,-0.21,0.15,4_analysis_models.txt
+m_unsigned_c_test,m_unsigned_test,ROUGE-L,0.21,0.01,0.40,4_analysis_models.txt
+m_unsigned_c_test,m_unsigned_test,human,-32.35,-34.48,-30.27,4_analysis_models.txt
+m_unsigned_c_test,m_unsigned_test,boxes_vertical_seen,-14.08,-17.91,-10.26,4_analysis_models.txt
+m_unsigned_c_test,m_unsigned_test,boxes_horizontal_seen,1.66,-1.34,4.47,4_analysis_models.txt
+m_unsigned_c_test,m_unsigned_test,boxes_vertical_unseen,-9.66,-12.83,-6.40,4_analysis_models.txt
+m_unsigned_c_test,m_unsigned_test,boxes_horizontal_unseen,1.51,-0.63,3.84,4_analysis_models.txt
+m_unsigned_c_test,m_unsigned_test,vsr_held_out,-7.16,-12.43,-1.93,4_analysis_models.txt
+m_unsigned_c_test,m_unsigned_test,vsr_all,-5.48,-6.83,-4.16,4_analysis_models.txt
+f_signed_c_rl_test,f_ort_rl_test,SPICE-All,0.636,0.519,0.753,4_analysis_spice.txt
+f_signed_c_rl_test,f_ort_rl_test,SPICE-Relation,0.238,0.088,0.398,4_analysis_spice.txt
+f_signed_c_rl_test,f_signed_rl_test,SPICE-All,0.163,0.055,0.273,4_analysis_spice.txt
+f_signed_c_rl_test,f_signed_rl_test,SPICE-Relation,0.192,0.050,0.347,4_analysis_spice.txt
+f_ort_c_rl_test,f_ort_rl_test,SPICE-All,0.683,0.567,0.795,4_analysis_spice.txt
+f_ort_c_rl_test,f_ort_rl_test,SPICE-Relation,0.642,0.480,0.815,4_analysis_spice.txt
+f_signed_c_rl_test,f_ort_c_rl_test,SPICE-All,-0.046,-0.163,0.076,4_analysis_spice.txt
+f_signed_c_rl_test,f_ort_c_rl_test,SPICE-Relation,-0.404,-0.569,-0.234,4_analysis_spice.txt
+f_signed_rl_test,f_ort_rl_test,SPICE-All,0.473,0.359,0.586,4_analysis_spice.txt
+f_signed_rl_test,f_ort_rl_test,SPICE-Relation,0.046,-0.108,0.200,4_analysis_spice.txt
+f_ort_rl_test,f_none_rl_test,SPICE-All,1.686,1.506,1.874,4_analysis_spice.txt
+f_ort_rl_test,f_none_rl_test,SPICE-Relation,1.057,0.821,1.289,4_analysis_spice.txt
+f_signed_c_test,f_ort_test,SPICE-All,-0.139,-0.268,-0.018,4_analysis_spice.txt
+f_signed_c_test,f_ort_test,SPICE-Relation,-0.143,-0.307,0.019,4_analysis_spice.txt
+f_signed_c_test,f_signed_test,SPICE-All,-0.108,-0.215,-0.009,4_analysis_spice.txt
+f_signed_c_test,f_signed_test,SPICE-Relation,-0.029,-0.167,0.104,4_analysis_spice.txt
+f_ort_c_test,f_ort_test,SPICE-All,0.040,-0.079,0.161,4_analysis_spice.txt
+f_ort_c_test,f_ort_test,SPICE-Relation,0.482,0.323,0.641,4_analysis_spice.txt
+f_signed_c_test,f_ort_c_test,SPICE-All,-0.179,-0.310,-0.048,4_analysis_spice.txt
+f_signed_c_test,f_ort_c_test,SPICE-Relation,-0.625,-0.809,-0.441,4_analysis_spice.txt
+f_signed_test,f_ort_test,SPICE-All,-0.031,-0.155,0.095,4_analysis_spice.txt
+f_signed_test,f_ort_test,SPICE-Relation,-0.114,-0.282,0.057,4_analysis_spice.txt
+f_ort_test,f_none_test,SPICE-All,0.126,-0.055,0.312,4_analysis_spice.txt
+f_ort_test,f_none_test,SPICE-Relation,0.163,-0.099,0.395,4_analysis_spice.txt
+f_signed_c_ensemble,f_ort_ensemble,SPICE-All,0.635,0.465,0.802,4_analysis_spice.txt
+f_signed_c_ensemble,f_ort_ensemble,SPICE-Relation,0.110,-0.125,0.334,4_analysis_spice.txt
+m_signed_c_test,m_ort_test,generated captions with the right direction,4.79,0.49,8.91,4_analysis_controls_mechanism.txt
+m_signed_c_test,m_signed_test,generated captions with the right direction,5.25,1.82,8.81,4_analysis_controls_mechanism.txt
+m_signed_c_test,m_signed_t_test,generated captions with the right direction,5.88,2.85,8.89,4_analysis_controls_mechanism.txt
+m_signed_c_test,m_discrete_c_test,generated captions with the right direction,2.79,-0.31,6.02,4_analysis_controls_mechanism.txt
+m_signed_c_test,m_gate_c_test,generated captions with the right direction,-0.39,-4.48,3.59,4_analysis_controls_mechanism.txt
+m_signed_test,m_ort_test,generated captions with the right direction,-0.45,-3.60,2.90,4_analysis_controls_mechanism.txt
+m_signed_test,m_unsigned_test,generated captions with the right direction,-2.68,-6.36,0.90,4_analysis_controls_mechanism.txt
+m_unsigned_test,m_ort_test,generated captions with the right direction,2.22,-1.29,6.03,4_analysis_controls_mechanism.txt
+m_ort_test,m_none_test,generated captions with the right direction,1.70,-1.64,5.41,4_analysis_controls_mechanism.txt
+m_ort_c_test,m_ort_test,generated captions with the right direction,-3.11,-10.78,4.97,4_analysis_controls_mechanism.txt
+m_none_c_test,m_none_test,generated captions with the right direction,1.86,-4.95,8.99,4_analysis_controls_mechanism.txt
+m_unsigned_c_test,m_unsigned_test,generated captions with the right direction,-3.87,-11.52,3.64,4_analysis_controls_mechanism.txt
+f_signed_c_rl_test,f_ort_rl_test,generated captions with the right direction,-2.51,-8.61,4.10,4_analysis_controls_full.txt
+f_signed_c_rl_test,f_signed_rl_test,generated captions with the right direction,-4.49,-12.75,3.89,4_analysis_controls_full.txt
+f_ort_c_rl_test,f_ort_rl_test,generated captions with the right direction,nan,nan,nan,4_analysis_controls_full.txt
+f_signed_c_rl_test,f_ort_c_rl_test,generated captions with the right direction,nan,nan,nan,4_analysis_controls_full.txt
+f_signed_rl_test,f_ort_rl_test,generated captions with the right direction,1.98,-5.80,9.85,4_analysis_controls_full.txt
+f_ort_rl_test,f_none_rl_test,generated captions with the right direction,2.22,-5.93,10.68,4_analysis_controls_full.txt
+f_signed_c_test,f_ort_test,generated captions with the right direction,1.65,-1.59,4.99,4_analysis_controls_full.txt
+f_signed_c_test,f_signed_test,generated captions with the right direction,3.22,-1.02,7.51,4_analysis_controls_full.txt
+f_ort_c_test,f_ort_test,generated captions with the right direction,0.98,-6.55,8.42,4_analysis_controls_full.txt
+f_signed_c_test,f_ort_c_test,generated captions with the right direction,0.67,-6.18,7.84,4_analysis_controls_full.txt
+f_signed_test,f_ort_test,generated captions with the right direction,-1.56,-6.31,3.24,4_analysis_controls_full.txt
+f_ort_test,f_none_test,generated captions with the right direction,-0.49,-5.21,4.49,4_analysis_controls_full.txt
+f_signed_c_ensemble,f_ort_ensemble,generated captions with the right direction,3.88,-6.35,14.32,4_analysis_controls_full.txt
+f_signed_c_rl_test,f_signed_rl_test,generated captions with the right direction,-4.07,-9.90,1.89,4_analysis_controls_extra_seeds.txt
+f_ort_c_rl_test,f_ort_rl_test,generated captions with the right direction,25.41,nan,nan,4_analysis_controls_extra_seeds.txt
+f_signed_c_rl_test,f_ort_c_rl_test,generated captions with the right direction,-27.93,nan,nan,4_analysis_controls_extra_seeds.txt
+f_signed_rl_test,f_ort_rl_test,generated captions with the right direction,1.56,-4.47,7.97,4_analysis_controls_extra_seeds.txt
+f_signed_c_test,f_signed_test,generated captions with the right direction,0.13,-2.40,2.74,4_analysis_controls_extra_seeds.txt
+f_ort_c_test,f_ort_test,generated captions with the right direction,1.46,-4.36,7.24,4_analysis_controls_extra_seeds.txt
+f_signed_c_test,f_ort_c_test,generated captions with the right direction,0.19,-5.15,5.77,4_analysis_controls_extra_seeds.txt
+f_signed_test,f_ort_test,generated captions with the right direction,1.52,-1.99,5.00,4_analysis_controls_extra_seeds.txt
+m_ort_c_test,m_ort_test,generated captions with the right direction,-1.71,-8.21,4.58,4_analysis_controls_extra_seeds.txt
+m_none_c_test,m_none_test,generated captions with the right direction,4.34,-1.21,9.76,4_analysis_controls_extra_seeds.txt
+m_unsigned_c_test,m_unsigned_test,generated captions with the right direction,-4.06,-10.53,2.00,4_analysis_controls_extra_seeds.txt
+m_signed_c_test,m_ort_test,"photographs, a left/right",46.6,43.4,49.2,5_whatsup_a.txt
+m_signed_c_test,m_ort_test,"photographs, a on/under",13.1,9.9,16.5,5_whatsup_a.txt
+f_signed_c_test,f_ort_test,"photographs, a left/right",47.6,45.1,49.2,5_whatsup_a.txt
+f_signed_c_test,f_ort_test,"photographs, a on/under",20.7,17.2,24.4,5_whatsup_a.txt
+f_signed_c_rl_test,f_ort_rl_test,"photographs, a left/right",46.0,43.2,48.5,5_whatsup_a.txt
+f_signed_c_rl_test,f_ort_rl_test,"photographs, a on/under",26.9,23.3,30.4,5_whatsup_a.txt
+m_signed_c_test,m_ort_test,"photographs, b front/behind",8.7,6.2,11.3,5_whatsup_b.txt
+m_signed_c_test,m_ort_test,"photographs, b left/right",48.7,47.4,49.7,5_whatsup_b.txt
+f_signed_c_test,f_ort_test,"photographs, b left/right",49.5,48.9,50.0,5_whatsup_b.txt
+f_signed_c_rl_test,f_ort_rl_test,"photographs, b left/right",50.5,49.2,52.0,5_whatsup_b.txt

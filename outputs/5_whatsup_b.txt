@@ -1,0 +1,68 @@
+WHATSUP m_discrete_c_s1_test | 69.1 33.8 38.2 | 99.0 99.5 99.0
+WHATSUP m_discrete_c_s2_test | 63.7 27.5 27.5 | 99.0 98.0 98.0
+WHATSUP m_discrete_c_s3_test | 59.3 23.5 18.6 | 99.0 100.0 99.0
+WHATSUP m_discrete_s1_test | 52.5 3.4 5.9 | 50.0 0.0 0.0
+WHATSUP m_discrete_s2_test | 51.5 1.5 2.9 | 50.0 0.0 0.0
+WHATSUP m_discrete_s3_test | 52.0 2.5 3.9 | 50.5 0.0 1.0
+WHATSUP m_gate_c_s1_test | 52.9 2.0 5.9 | 52.0 1.5 9.8
+WHATSUP m_gate_c_s2_test | 50.5 4.4 3.9 | 50.0 1.0 6.9
+WHATSUP m_gate_c_s3_test | 49.0 2.9 1.0 | 50.0 0.5 4.9
+WHATSUP m_gate_s1_test | 51.5 0.5 2.9 | 50.5 0.0 1.0
+WHATSUP m_none_c_s1_test | 52.5 0.0 6.9 | 50.0 0.0 3.9
+WHATSUP m_none_s1_test | 51.0 0.0 2.0 | 50.0 0.0 0.0
+WHATSUP m_none_s2_test | 50.0 0.0 0.0 | 50.0 0.0 0.0
+WHATSUP m_none_s3_test | 51.5 0.0 2.9 | 50.0 0.0 0.0
+WHATSUP m_ort_c_s1_test | 51.0 0.0 2.9 | 52.5 0.0 6.9
+WHATSUP m_ort_s1_test | 51.0 0.0 2.0 | 51.0 0.0 2.0
+WHATSUP m_ort_s2_test | 53.4 0.0 6.9 | 50.0 0.0 0.0
+WHATSUP m_ort_s3_test | 49.5 0.0 0.0 | 50.5 0.0 1.0
+WHATSUP m_signed_c_s1_test | 63.7 29.4 27.5 | 99.0 100.0 99.0
+WHATSUP m_signed_c_s2_test | 61.3 27.0 22.5 | 99.5 100.0 99.0
+WHATSUP m_signed_c_s3_test | 54.9 14.7 9.8 | 99.0 98.5 98.0
+WHATSUP m_signed_s1_test | 50.5 2.5 1.0 | 50.0 1.0 1.0
+WHATSUP m_signed_s2_test | 51.5 2.0 3.9 | 49.5 0.0 0.0
+WHATSUP m_signed_s3_test | 51.5 3.4 3.9 | 50.5 1.5 2.0
+WHATSUP m_signed_t_s1_test | 60.8 20.6 21.6 | 99.5 99.5 99.0
+WHATSUP m_signed_t_s2_test | 60.8 16.7 21.6 | 100.0 99.5 100.0
+WHATSUP m_signed_t_s3_test | 51.5 4.9 3.9 | 99.0 98.0 98.0
+WHATSUP m_unsigned_c_s1_test | 51.0 0.0 3.9 | 50.0 0.0 5.9
+WHATSUP m_unsigned_s1_test | 50.5 0.0 1.0 | 50.0 0.0 0.0
+WHATSUP m_unsigned_s2_test | 50.0 0.0 2.0 | 50.0 0.0 0.0
+WHATSUP m_unsigned_s3_test | 50.0 0.0 2.0 | 50.0 0.0 0.0
+WHATSUP check 31 e4b69ad43024
+GAP m_signed_c_s1_test x3 minus m_ort_s1_test x3 | b front/behind | 8.7 6.2 11.3
+GAP m_signed_c_s1_test x3 minus m_ort_s1_test x3 | b left/right | 48.7 47.4 49.7
+GAP check 2 acee5413e9bb
+SETS 102 all four right and all four follow the reflected boxes 17
+FOUR m_ort_s1_test | 25.2 1.0 0.0 | 26.2 2.0 0.0
+FOUR m_ort_s2_test | 26.7 3.4 0.0 | 25.0 0.5 0.0
+FOUR m_ort_s3_test | 24.5 0.0 0.0 | 23.3 0.0 0.0
+FOUR m_signed_c_s1_test | 63.5 45.1 11.8 | 71.6 54.9 32.4
+FOUR m_signed_c_s2_test | 51.2 49.5 0.0 | 57.6 35.3 12.7
+FOUR m_signed_c_s3_test | 56.6 48.5 0.0 | 51.5 27.0 11.8
+FOUR check 6 f2b5618853f8
+WHATSUPFULL f_none_s1_rl_test | 48.0 0.0 2.0
+WHATSUPFULL f_none_s1_test | 50.0 0.0 0.0
+WHATSUPFULL f_ort_c_s1_rl_test | 48.0 0.0 1.0
+WHATSUPFULL f_ort_c_s1_test | 49.0 0.0 3.9
+WHATSUPFULL f_ort_ensemble | 49.5 0.0 2.0
+WHATSUPFULL f_ort_s1_rl_test | 49.0 0.0 3.9
+WHATSUPFULL f_ort_s1_test | 50.0 0.0 0.0
+WHATSUPFULL f_ort_s2_rl_test | 48.5 0.0 2.9
+WHATSUPFULL f_ort_s2_test | 50.0 0.0 0.0
+WHATSUPFULL f_ort_s3_rl_test | 50.0 0.0 0.0
+WHATSUPFULL f_ort_s3_test | 50.0 0.0 0.0
+WHATSUPFULL f_signed_c_ensemble | 100.0 100.0 100.0
+WHATSUPFULL f_signed_c_s1_rl_test | 100.0 100.0 100.0
+WHATSUPFULL f_signed_c_s1_test | 100.0 100.0 100.0
+WHATSUPFULL f_signed_c_s2_rl_test | 100.0 100.0 100.0
+WHATSUPFULL f_signed_c_s2_test | 100.0 100.0 100.0
+WHATSUPFULL f_signed_c_s3_rl_test | 99.0 98.5 98.0
+WHATSUPFULL f_signed_c_s3_test | 98.5 98.0 97.1
+WHATSUPFULL f_signed_s1_rl_test | 51.0 2.9 8.8
+WHATSUPFULL f_signed_s1_test | 49.0 0.5 0.0
+WHATSUPFULL check 20 095b492d48ba
+GAP f_signed_c_s1_test x3 minus f_ort_s1_test x3 | b left/right | 49.5 48.9 50.0
+GAP check 1 cf7bfbc75c0b
+GAP f_signed_c_s1_rl_test x3 minus f_ort_s1_rl_test x3 | b left/right | 50.5 49.2 52.0
+GAP check 1 6e1f248594da

@@ -1,0 +1,8 @@
+1949.5s 123 All undefined for 0 of 12321
+1949.7s 124 12:19:32 SPICE All {'original': 22.41, 'synonym': 21.75, 'reversed': 21.55, 'wrong object': 13.93} direction [0.0, -0.08, 0.09] object -8.49 no loss 79.4 under 5 84.4
+1949.9s 125 Relation undefined for 9 of 12321
+1950.0s 126 12:19:32 SPICE Relation {'original': 3.58, 'synonym': 2.98, 'reversed': 2.8, 'wrong object': 1.15} direction [-0.05, -0.15, 0.05] object -2.43 no loss 96.1 under 5 96.4
+1950.1s 127 Object undefined for 0 of 12321
+1950.2s 128 12:19:32 SPICE Object {'original': 41.64, 'synonym': 41.23, 'reversed': 40.92, 'wrong object': 27.18} direction [0.0, -0.12, 0.13] object -14.46 no loss 83.3 under 5 85.2
+1950.5s 129 12:19:33 CIDEr-D {'original': 98.15, 'synonym': 81.92, 'reversed': 82.92, 'wrong object': 62.69} direction [-0.56, -0.94, -0.22] object -35.46 no loss 18.8 under 5 48.3
+1950.5s 131 code 86c3c8409cbf

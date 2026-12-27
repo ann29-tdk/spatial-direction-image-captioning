@@ -1,0 +1,94 @@
+STATED m_discrete_c_s1_test 126 78.6 164 80.5
+STATED m_discrete_c_s2_test 126 77.0 160 78.1
+STATED m_discrete_c_s3_test 129 75.2 160 78.1
+STATED m_discrete_s1_test 122 73.8 160 76.2
+STATED m_discrete_s2_test 134 76.9 169 78.1
+STATED m_discrete_s3_test 131 75.6 164 78.7
+STATED m_gate_c_s1_test 95 80.0 126 84.1
+STATED m_gate_c_s2_test 102 80.4 130 80.8
+STATED m_gate_c_s3_test 99 81.8 124 81.5
+STATED m_gate_s1_test 114 73.7 147 77.6
+STATED m_none_c_s1_test 82 75.6 96 77.1
+STATED m_none_s1_test 114 72.8 148 74.3
+STATED m_none_s2_test 128 75.0 162 75.3
+STATED m_none_s3_test 120 72.5 146 76.0
+STATED m_ort_c_s1_test 71 74.6 84 73.8
+STATED m_ort_s1_test 117 75.2 150 77.3
+STATED m_ort_s2_test 128 76.6 167 78.4
+STATED m_ort_s3_test 126 73.8 164 75.0
+STATED m_signed_c_s1_test 115 80.9 145 82.1
+STATED m_signed_c_s2_test 126 81.7 161 83.2
+STATED m_signed_c_s3_test 113 77.0 148 79.7
+STATED m_signed_s1_test 124 73.4 153 74.5
+STATED m_signed_s2_test 125 78.4 158 81.0
+STATED m_signed_s3_test 125 72.8 165 73.9
+STATED m_signed_t_s1_test 125 72.0 153 71.9
+STATED m_signed_t_s2_test 118 78.8 155 79.4
+STATED m_signed_t_s3_test 128 75.8 168 76.2
+STATED m_unsigned_c_s1_test 74 75.7 89 75.3
+STATED m_unsigned_s1_test 119 79.0 145 80.7
+STATED m_unsigned_s2_test 122 75.4 156 78.8
+STATED m_unsigned_s3_test 116 76.7 145 77.9
+STATED people 136 82.4 219 86.3
+STATED check 32 a65ca3ba0df5
+SDIFF m_signed_c_test:m_ort_test +4.79 +0.49 +8.91
+SDIFF m_signed_c_test:m_signed_test +5.25 +1.82 +8.81
+SDIFF m_signed_c_test:m_signed_t_test +5.88 +2.85 +8.89
+SDIFF m_signed_c_test:m_discrete_c_test +2.79 -0.31 +6.02
+SDIFF m_signed_c_test:m_gate_c_test -0.39 -4.48 +3.59
+SDIFF m_signed_test:m_ort_test -0.45 -3.60 +2.90
+SDIFF m_signed_test:m_unsigned_test -2.68 -6.36 +0.90
+SDIFF m_unsigned_test:m_ort_test +2.22 -1.29 +6.03
+SDIFF m_ort_test:m_none_test +1.70 -1.64 +5.41
+SDIFF m_ort_c_test:m_ort_test -3.11 -10.78 +4.97
+SDIFF m_none_c_test:m_none_test +1.86 -4.95 +8.99
+SDIFF m_unsigned_c_test:m_unsigned_test -3.87 -11.52 +3.64
+SDIFF check 12 621b023515af
+OBJECT m_discrete_c_s1_test 1018 99.6 93.3
+OBJECT m_discrete_c_s2_test 1018 99.6 92.8
+OBJECT m_discrete_c_s3_test 1018 99.6 94.7
+OBJECT m_discrete_s1_test 1018 99.7 95.5
+OBJECT m_discrete_s2_test 1018 99.5 94.8
+OBJECT m_discrete_s3_test 1018 99.6 95.6
+OBJECT m_gate_c_s1_test 1018 99.5 88.5
+OBJECT m_gate_c_s2_test 1018 99.5 89.3
+OBJECT m_gate_c_s3_test 1018 99.4 90.6
+OBJECT m_gate_s1_test 1018 99.7 94.9
+OBJECT m_none_c_s1_test 1018 99.4 63.1
+OBJECT m_none_s1_test 1018 99.5 94.9
+OBJECT m_none_s2_test 1018 99.4 94.9
+OBJECT m_none_s3_test 1018 99.5 94.2
+OBJECT m_ort_c_s1_test 1018 99.3 60.7
+OBJECT m_ort_s1_test 1018 99.4 94.4
+OBJECT m_ort_s2_test 1018 99.5 95.3
+OBJECT m_ort_s3_test 1018 99.6 94.8
+OBJECT m_signed_c_s1_test 1018 99.6 93.2
+OBJECT m_signed_c_s2_test 1018 99.6 94.1
+OBJECT m_signed_c_s3_test 1018 99.5 93.7
+OBJECT m_signed_s1_test 1018 99.6 95.1
+OBJECT m_signed_s2_test 1018 99.5 95.4
+OBJECT m_signed_s3_test 1018 99.5 94.5
+OBJECT m_signed_t_s1_test 1018 99.5 97.2
+OBJECT m_signed_t_s2_test 1018 99.5 97.5
+OBJECT m_signed_t_s3_test 1018 99.6 97.7
+OBJECT m_unsigned_c_s1_test 1018 99.4 62.3
+OBJECT m_unsigned_s1_test 1018 99.5 94.7
+OBJECT m_unsigned_s2_test 1018 99.6 95.6
+OBJECT m_unsigned_s3_test 1018 99.6 94.0
+OBJECT check 31 a87a23d6509f
+REWRITE m_discrete_c_s1_test 244 61.9 0.0 38.1 99.6
+REWRITE m_discrete_c_s2_test 253 60.1 1.6 38.3 99.2
+REWRITE m_discrete_c_s3_test 245 55.9 0.4 43.7 99.6
+REWRITE m_gate_c_s1_test 212 47.2 6.1 46.7 99.1
+REWRITE m_gate_c_s2_test 209 33.0 2.9 64.1 99.5
+REWRITE m_gate_c_s3_test 219 36.5 5.5 58.0 100.0
+REWRITE m_signed_c_s1_test 230 63.9 0.0 36.1 98.3
+REWRITE m_signed_c_s2_test 257 61.9 0.8 37.4 99.2
+REWRITE m_signed_c_s3_test 243 59.7 0.4 39.9 100.0
+REWRITE m_signed_s1_test 262 0.0 78.2 21.8 99.6
+REWRITE m_signed_s2_test 275 0.0 72.0 28.0 99.3
+REWRITE m_signed_s3_test 277 0.4 74.7 24.9 100.0
+REWRITE m_signed_t_s1_test 258 0.0 78.3 21.7 99.2
+REWRITE m_signed_t_s2_test 265 0.4 72.5 27.2 99.6
+REWRITE m_signed_t_s3_test 269 0.0 68.4 31.6 99.3
+REWRITE check 15 ce67ffaf9a7a

@@ -1,0 +1,319 @@
+ROW f_none_s1_rl_test 82.41 42.44 29.53 60.89 140.48 - | 64.1 56.3 48.0 47.9 47.0 56.2 59.9 | 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | 546 63 73.0
+ROW f_none_s1_test 77.71 39.38 31.22 60.02 134.55 - | 95.8 66.8 47.7 63.2 49.8 62.0 61.0 | 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | 988 121 76.9
+ROW f_ort_c_s1_rl_test 84.66 43.26 31.40 62.02 150.60 - | 44.2 48.9 47.9 51.3 50.9 51.2 54.7 | 0.2 1.2 1.7 0.2 0.4 0.0 0.3 | 30 0 -
+ROW f_ort_c_s1_test 79.30 40.38 31.39 60.51 136.16 - | 61.2 50.7 48.5 67.8 47.4 61.2 55.4 | 0.3 0.2 0.7 0.2 0.0 0.0 0.0 | 411 68 77.9
+ROW f_ort_c_s2_rl_test 84.62 43.07 31.36 61.96 149.72 - | 44.5 53.9 45.5 56.1 50.8 58.7 56.1 | 0.3 0.4 0.7 0.0 0.2 0.0 0.1 | 26 0 -
+ROW f_ort_c_s2_test 79.06 40.47 31.26 60.42 136.12 - | 59.7 52.7 51.2 57.7 49.0 52.9 57.8 | 0.3 0.2 1.0 0.2 0.4 0.8 0.1 | 405 73 76.7
+ROW f_ort_c_s3_rl_test 84.48 43.46 31.45 62.03 150.19 - | 48.5 49.7 51.2 55.7 48.9 47.1 49.6 | 0.3 0.4 1.4 0.4 0.1 0.0 0.2 | 24 0 -
+ROW f_ort_c_s3_test 79.30 40.55 31.30 60.44 136.13 - | 60.3 56.7 53.0 56.9 51.8 59.5 62.0 | 0.2 1.2 1.0 0.0 0.1 0.0 0.3 | 427 72 81.9
+ROW f_ort_ensemble 85.42 44.67 31.34 62.32 151.31 - | 65.5 59.8 47.6 54.7 50.9 57.9 60.7 | 0.0 0.0 0.4 0.2 0.1 0.8 0.2 | 359 53 73.6
+ROW f_ort_s1_rl_test 84.70 43.57 30.68 61.49 147.25 - | 62.6 56.1 50.8 53.9 48.8 56.2 55.4 | 0.0 0.0 0.1 0.0 0.1 0.0 0.1 | 320 44 72.7
+ROW f_ort_s1_test 78.06 39.45 31.31 60.12 134.52 - | 96.2 67.4 47.2 70.2 50.3 62.8 61.9 | 0.0 0.0 0.1 0.0 0.0 0.0 0.0 | 984 105 81.0
+ROW f_ort_s2_rl_test 84.79 43.22 31.04 61.69 148.13 - | 71.3 55.7 46.1 51.9 50.4 56.2 60.0 | 0.0 0.2 0.0 0.0 0.0 0.0 0.1 | 320 52 80.8
+ROW f_ort_s2_test 77.82 39.28 31.17 60.00 133.99 - | 96.0 65.4 49.0 67.6 49.9 56.2 60.9 | 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | 999 118 72.0
+ROW f_ort_s3_rl_test 84.36 43.25 31.12 61.66 149.34 - | 72.1 59.6 48.0 54.5 51.6 55.4 59.7 | 0.0 0.0 0.0 0.2 0.0 0.8 0.2 | 335 51 70.6
+ROW f_ort_s3_test 77.77 39.26 31.15 60.00 133.45 - | 96.5 65.0 47.0 66.4 49.8 54.5 62.7 | 0.0 0.0 0.0 0.0 0.1 0.0 0.1 | 1002 121 76.0
+ROW f_signed_c_ensemble 85.14 44.28 31.69 62.37 152.56 - | 98.0 98.2 96.3 72.2 95.4 83.5 82.5 | 98.8 99.2 99.3 78.7 94.6 90.1 92.1 | 400 64 73.4
+ROW f_signed_c_s1_rl_test 84.36 43.08 31.30 61.58 149.20 - | 97.1 98.2 95.7 65.6 93.2 84.3 82.3 | 97.5 98.0 98.3 80.1 93.1 87.6 88.6 | 389 54 72.2
+ROW f_signed_c_s1_test 78.34 39.71 31.41 60.33 134.76 - | 97.7 97.6 96.6 87.1 93.2 73.6 76.9 | 96.6 97.8 98.7 85.3 92.0 73.6 75.6 | 1043 132 74.2
+ROW f_signed_c_s2_rl_test 84.36 42.75 31.31 61.83 148.91 - | 97.9 97.8 95.5 75.5 86.6 78.5 78.7 | 97.1 97.4 98.3 79.3 76.7 84.3 84.8 | 370 61 67.2
+ROW f_signed_c_s2_test 78.07 39.53 31.29 60.24 134.15 - | 97.6 98.8 96.4 88.7 92.0 75.2 77.1 | 97.1 98.4 98.9 83.9 88.9 70.2 79.1 | 1013 118 83.1
+ROW f_signed_c_s3_rl_test 84.38 43.16 31.38 61.82 149.66 - | 96.8 98.4 95.5 77.9 93.1 77.7 80.4 | 97.1 98.8 98.6 71.8 92.7 83.5 84.3 | 375 55 67.3
+ROW f_signed_c_s3_test 78.03 39.32 31.24 60.08 134.09 - | 97.4 97.8 96.3 92.6 92.5 76.0 77.1 | 97.0 98.2 98.5 75.1 91.6 73.6 77.0 | 1027 130 76.9
+ROW f_signed_s1_rl_test 84.41 43.23 31.29 61.83 149.82 - | 78.6 58.8 50.9 59.0 50.8 53.7 56.6 | 4.0 7.2 5.1 8.9 4.0 5.0 5.0 | 358 48 75.0
+ROW f_signed_s1_test 78.16 39.84 31.55 60.45 134.94 - | 96.7 70.4 47.1 65.8 48.3 63.6 62.3 | 0.7 7.6 1.5 8.7 3.1 0.0 2.8 | 1033 119 74.8
+ROW f_signed_s2_rl_test 84.46 42.94 31.16 61.66 148.91 - | 75.2 59.2 46.8 52.9 49.0 53.7 57.8 | 4.9 3.6 1.7 6.6 3.9 4.1 4.5 | 385 49 73.5
+ROW f_signed_s2_test 77.78 39.29 31.33 60.19 134.18 - | 96.7 68.8 47.0 64.4 48.6 64.5 61.6 | 1.2 12.9 1.3 11.7 3.6 8.3 4.4 | 1030 122 83.6
+ROW f_signed_s3_rl_test 84.54 43.34 31.18 61.78 149.18 - | 72.9 61.6 49.8 57.9 50.2 53.7 55.7 | 4.3 6.2 5.1 7.8 4.6 4.1 4.6 | 364 53 77.4
+ROW f_signed_s3_test 77.77 39.30 31.32 60.12 134.29 - | 95.8 67.6 48.9 67.4 47.2 61.2 59.8 | 1.6 6.4 2.1 9.3 1.5 3.3 4.1 | 1011 122 75.4
+ROW m_discrete_c_s1_test 75.22 36.32 29.64 57.81 122.35 - | 92.3 96.2 87.8 86.1 74.7 67.8 69.8 | 92.7 97.8 90.8 83.1 54.0 50.4 53.3 | 914 126 78.6
+ROW m_discrete_c_s2_test 75.61 36.43 29.68 57.93 122.01 - | 91.4 97.0 93.9 89.9 87.3 71.9 76.2 | 91.0 98.2 95.6 86.5 82.5 64.5 69.2 | 918 126 77.0
+ROW m_discrete_c_s3_test 75.00 36.08 29.48 57.61 121.86 - | 93.3 97.0 92.6 81.9 76.9 69.4 72.7 | 92.7 97.2 96.2 81.9 57.9 52.1 59.3 | 939 129 75.2
+ROW m_discrete_s1_test 75.14 36.25 29.56 57.70 122.40 - | 95.4 65.4 47.7 64.8 49.5 62.0 60.7 | 2.2 11.3 0.1 11.7 1.7 7.4 5.4 | 1092 122 73.8
+ROW m_discrete_s2_test 75.17 36.03 29.74 57.89 121.69 - | 94.6 66.4 48.9 64.8 51.4 62.8 61.1 | 2.0 12.1 0.0 13.1 1.9 1.7 4.8 | 1074 134 76.9
+ROW m_discrete_s3_test 75.07 36.21 29.78 57.69 123.06 - | 95.9 62.8 45.9 57.9 49.7 60.3 61.8 | 2.9 14.1 0.7 13.3 1.5 4.1 6.0 | 1066 131 75.6
+ROW m_gate_c_s1_test 75.11 35.53 29.27 57.32 120.17 - | 87.1 81.9 49.0 55.3 47.7 60.3 61.0 | 78.3 80.7 2.1 81.1 1.1 24.8 28.0 | 805 95 80.0
+ROW m_gate_c_s2_test 75.10 35.57 29.34 57.41 120.77 - | 87.8 80.3 49.3 55.9 51.5 63.6 62.7 | 79.7 77.3 3.8 78.5 1.4 24.0 24.8 | 793 102 80.4
+ROW m_gate_c_s3_test 75.21 35.88 29.39 57.51 121.78 - | 89.7 82.7 50.2 51.3 52.1 57.0 61.4 | 80.8 79.3 3.4 84.9 1.0 26.4 29.6 | 854 99 81.8
+ROW m_gate_s1_test 74.69 35.40 29.39 57.28 120.29 - | 94.6 64.2 47.6 59.6 49.5 57.9 56.3 | 0.1 0.6 0.4 1.2 0.8 2.5 0.7 | 1052 114 73.7
+ROW m_gate_s2_test 74.64 35.27 29.42 57.35 120.42 - | 94.9 63.4 46.8 60.2 51.2 67.8 59.9 | 0.4 2.0 0.5 2.0 0.2 2.5 0.5 | 1036 119 78.2
+ROW m_gate_s3_test 74.83 35.70 29.53 57.72 121.36 - | 94.8 63.0 44.4 62.8 49.9 52.9 57.7 | 0.4 0.6 1.1 2.4 0.7 1.7 1.1 | 1090 124 73.4
+ROW m_none_c_s1_test 75.90 36.45 29.47 57.81 122.01 - | 62.7 47.5 49.1 53.7 52.7 56.2 53.9 | 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | 430 82 75.6
+ROW m_none_c_s2_test 75.53 36.03 29.19 57.40 121.03 - | 61.7 49.7 49.2 54.5 47.6 47.1 55.3 | 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | 408 64 78.1
+ROW m_none_c_s3_test 75.78 36.46 29.42 57.61 121.90 - | 62.2 48.3 47.9 54.5 51.2 61.2 59.0 | 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | 474 85 82.4
+ROW m_none_s1_test 75.08 35.94 29.54 57.58 121.16 - | 94.4 61.8 48.5 62.6 50.3 62.8 58.4 | 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | 1060 114 72.8
+ROW m_none_s2_test 74.80 35.21 29.35 57.36 120.25 - | 94.9 62.2 48.3 64.8 49.1 53.7 59.1 | 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | 1059 128 75.0
+ROW m_none_s3_test 74.59 35.40 29.42 57.28 120.10 - | 94.5 62.8 48.3 62.8 49.3 62.8 62.8 | 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | 1091 120 72.5
+ROW m_ort_c_s1_test 75.57 36.17 29.35 57.45 121.72 - | 59.4 50.3 51.6 50.5 50.9 59.5 56.8 | 0.2 0.4 0.5 0.0 0.0 0.0 0.1 | 429 71 74.6
+ROW m_ort_c_s2_test 75.62 35.99 29.33 57.52 121.58 - | 61.1 53.5 52.1 58.6 49.5 65.3 58.9 | 0.2 0.2 0.4 0.0 0.2 0.0 0.0 | 389 65 76.9
+ROW m_ort_c_s3_test 76.02 36.51 29.42 57.65 122.91 - | 61.7 53.1 47.1 51.5 51.8 49.6 54.9 | 0.3 0.0 0.7 0.2 0.1 0.0 0.2 | 439 63 74.6
+ROW m_ort_s1_test 74.54 35.21 29.35 57.22 120.00 - | 94.4 64.6 46.5 60.4 47.4 57.9 57.5 | 0.0 0.0 0.5 0.0 0.1 0.0 0.0 | 1065 117 75.2
+ROW m_ort_s2_test 74.63 35.38 29.43 57.36 120.41 - | 94.9 63.4 47.9 59.4 49.2 64.5 60.3 | 0.0 0.0 0.0 0.0 0.0 0.0 0.0 | 1067 128 76.6
+ROW m_ort_s3_test 74.96 35.89 29.52 57.78 122.10 - | 94.4 61.4 46.0 62.4 47.8 56.2 58.0 | 0.1 0.0 0.0 0.0 0.0 0.0 0.0 | 1069 126 73.8
+ROW m_signed_c_s1_test 75.53 36.61 29.65 57.87 122.93 - | 91.8 96.4 93.9 84.7 83.9 73.6 73.1 | 91.9 95.8 96.6 84.7 76.3 60.3 64.5 | 894 115 80.9
+ROW m_signed_c_s2_test 75.06 35.88 29.53 57.58 121.74 - | 92.8 95.6 92.0 86.3 87.3 73.6 71.3 | 92.1 96.8 97.1 84.3 79.9 57.9 60.3 | 951 126 81.7
+ROW m_signed_c_s3_test 75.50 36.38 29.66 58.04 122.66 - | 91.7 96.4 93.8 88.7 86.8 71.1 69.6 | 91.4 97.6 97.1 86.7 79.3 49.6 51.7 | 904 113 77.0
+ROW m_signed_s1_test 75.32 36.38 29.69 57.85 123.09 - | 95.1 68.2 50.4 64.4 52.6 66.9 61.5 | 2.4 14.7 3.2 14.9 3.7 6.6 6.8 | 1041 124 73.4
+ROW m_signed_s2_test 75.21 36.11 29.71 57.74 122.04 - | 95.4 71.4 51.7 68.4 49.9 62.0 61.6 | 3.3 14.3 2.5 15.3 3.1 3.3 6.5 | 1097 125 78.4
+ROW m_signed_s3_test 75.19 36.18 29.72 57.83 123.03 - | 94.6 69.6 47.2 66.4 47.1 61.2 60.7 | 3.1 18.5 2.0 17.9 3.4 5.8 6.3 | 1094 125 72.8
+ROW m_signed_t_s1_test 75.24 36.08 29.56 57.73 121.90 - | 96.8 94.8 89.2 86.5 84.5 69.4 71.2 | 5.1 67.4 91.4 59.0 83.1 24.0 33.7 | 1038 125 72.0
+ROW m_signed_t_s2_test 74.90 35.75 29.40 57.46 120.99 - | 97.4 95.4 84.4 82.9 81.6 68.6 71.6 | 5.1 63.2 87.9 50.9 77.2 28.1 34.0 | 1080 118 78.8
+ROW m_signed_t_s3_test 75.33 36.06 29.55 57.76 122.23 - | 97.5 96.2 85.6 81.3 73.0 70.2 68.1 | 5.0 66.6 87.3 49.1 51.6 15.7 19.9 | 1063 128 75.8
+ROW m_unsigned_c_s1_test 76.36 37.00 29.65 58.11 123.65 - | 61.7 46.7 48.6 52.1 52.7 55.4 56.4 | 0.2 0.2 0.2 0.0 0.1 0.8 0.1 | 433 74 75.7
+ROW m_unsigned_c_s2_test 76.00 36.84 29.62 57.88 123.14 - | 61.6 53.5 48.5 55.9 50.4 52.1 50.6 | 0.2 0.8 1.4 0.0 0.4 0.0 0.1 | 470 86 75.6
+ROW m_unsigned_c_s3_test 76.24 37.11 29.59 57.97 123.60 - | 64.5 47.3 49.6 53.3 52.1 60.3 57.5 | 0.0 0.4 0.5 0.0 0.0 0.0 0.0 | 466 76 77.6
+ROW m_unsigned_s1_test 75.42 36.12 29.63 57.89 122.79 - | 94.8 65.4 47.4 62.2 51.8 65.3 62.2 | 0.0 0.0 0.1 0.0 0.2 0.0 0.1 | 1049 119 79.0
+ROW m_unsigned_s2_test 75.04 35.84 29.64 57.63 121.58 - | 95.7 63.8 47.0 66.6 47.6 63.6 59.7 | 0.0 0.0 0.0 0.2 0.0 0.0 0.0 | 1080 122 75.4
+ROW m_unsigned_s3_test 75.25 36.30 29.68 57.82 122.97 - | 94.2 60.6 47.3 61.6 51.2 60.3 59.1 | 0.0 0.0 0.1 0.0 0.1 0.0 0.0 | 1078 116 76.7
+ROW check 67 227887fb09ec
+TEST f_signed_c_rl_test:f_ort_rl_test CIDEr-D +1.02 +0.36 +1.67
+TEST f_signed_c_rl_test:f_ort_rl_test METEOR +0.39 +0.26 +0.53
+TEST f_signed_c_rl_test:f_ort_rl_test ROUGE-L +0.13 -0.03 +0.29
+TEST f_signed_c_rl_test:f_ort_rl_test human +28.60 +26.38 +30.97
+TEST f_signed_c_rl_test:f_ort_rl_test boxes_vertical_seen +40.98 +37.73 +44.11
+TEST f_signed_c_rl_test:f_ort_rl_test boxes_horizontal_seen +47.25 +44.63 +49.68
+TEST f_signed_c_rl_test:f_ort_rl_test boxes_vertical_unseen +19.52 +15.78 +23.32
+TEST f_signed_c_rl_test:f_ort_rl_test boxes_horizontal_unseen +40.71 +38.32 +43.07
+TEST f_signed_c_rl_test:f_ort_rl_test vsr_held_out +24.24 +16.09 +31.99
+TEST f_signed_c_rl_test:f_ort_rl_test vsr_all +22.10 +20.14 +23.99
+TEST f_signed_c_rl_test:f_signed_rl_test CIDEr-D -0.05 -0.68 +0.61
+TEST f_signed_c_rl_test:f_signed_rl_test METEOR +0.08 -0.05 +0.22
+TEST f_signed_c_rl_test:f_signed_rl_test ROUGE-L -0.01 -0.17 +0.15
+TEST f_signed_c_rl_test:f_signed_rl_test human +21.67 +19.76 +23.59
+TEST f_signed_c_rl_test:f_signed_rl_test boxes_vertical_seen +38.30 +34.74 +41.82
+TEST f_signed_c_rl_test:f_signed_rl_test boxes_horizontal_seen +46.37 +43.76 +48.78
+TEST f_signed_c_rl_test:f_signed_rl_test boxes_vertical_unseen +16.36 +11.79 +21.27
+TEST f_signed_c_rl_test:f_signed_rl_test boxes_horizontal_unseen +40.98 +38.55 +43.48
+TEST f_signed_c_rl_test:f_signed_rl_test vsr_held_out +26.45 +17.78 +34.72
+TEST f_signed_c_rl_test:f_signed_rl_test vsr_all +23.79 +21.75 +25.96
+TEST f_ort_c_rl_test:f_ort_rl_test CIDEr-D +1.93 +1.30 +2.56
+TEST f_ort_c_rl_test:f_ort_rl_test METEOR +0.44 +0.30 +0.59
+TEST f_ort_c_rl_test:f_ort_rl_test ROUGE-L +0.39 +0.22 +0.55
+TEST f_ort_c_rl_test:f_ort_rl_test human -22.89 -25.63 -20.05
+TEST f_ort_c_rl_test:f_ort_rl_test boxes_vertical_seen -6.37 -10.70 -2.17
+TEST f_ort_c_rl_test:f_ort_rl_test boxes_horizontal_seen -0.08 -2.87 +2.50
+TEST f_ort_c_rl_test:f_ort_rl_test boxes_vertical_unseen +0.94 -2.99 +4.81
+TEST f_ort_c_rl_test:f_ort_rl_test boxes_horizontal_unseen -0.08 -2.42 +2.45
+TEST f_ort_c_rl_test:f_ort_rl_test vsr_held_out -3.58 -10.72 +3.89
+TEST f_ort_c_rl_test:f_ort_rl_test vsr_all -4.91 -6.85 -3.06
+TEST f_signed_c_rl_test:f_ort_c_rl_test CIDEr-D -0.91 -1.62 -0.24
+TEST f_signed_c_rl_test:f_ort_c_rl_test METEOR -0.05 -0.19 +0.10
+TEST f_signed_c_rl_test:f_ort_c_rl_test ROUGE-L -0.26 -0.42 -0.09
+TEST f_signed_c_rl_test:f_ort_c_rl_test human +51.50 +49.52 +53.47
+TEST f_signed_c_rl_test:f_ort_c_rl_test boxes_vertical_seen +47.35 +44.42 +50.42
+TEST f_signed_c_rl_test:f_ort_c_rl_test boxes_horizontal_seen +47.32 +44.90 +49.62
+TEST f_signed_c_rl_test:f_ort_c_rl_test boxes_vertical_unseen +18.58 +13.48 +23.78
+TEST f_signed_c_rl_test:f_ort_c_rl_test boxes_horizontal_unseen +40.78 +38.49 +43.13
+TEST f_signed_c_rl_test:f_ort_c_rl_test vsr_held_out +27.82 +20.28 +35.48
+TEST f_signed_c_rl_test:f_ort_c_rl_test vsr_all +27.01 +25.10 +28.98
+TEST f_signed_rl_test:f_ort_rl_test CIDEr-D +1.07 +0.42 +1.70
+TEST f_signed_rl_test:f_ort_rl_test METEOR +0.31 +0.19 +0.44
+TEST f_signed_rl_test:f_ort_rl_test ROUGE-L +0.14 -0.02 +0.30
+TEST f_signed_rl_test:f_ort_rl_test human +6.93 +5.30 +8.70
+TEST f_signed_rl_test:f_ort_rl_test boxes_vertical_seen +2.68 -0.60 +5.91
+TEST f_signed_rl_test:f_ort_rl_test boxes_horizontal_seen +0.87 -1.44 +3.20
+TEST f_signed_rl_test:f_ort_rl_test boxes_vertical_unseen +3.15 -0.39 +6.90
+TEST f_signed_rl_test:f_ort_rl_test boxes_horizontal_unseen -0.28 -2.88 +2.38
+TEST f_signed_rl_test:f_ort_rl_test vsr_held_out -2.20 -9.12 +4.52
+TEST f_signed_rl_test:f_ort_rl_test vsr_all -1.69 -3.36 +0.06
+TEST f_ort_rl_test:f_none_rl_test CIDEr-D +7.76 +6.65 +8.81
+TEST f_ort_rl_test:f_none_rl_test METEOR +1.48 +1.27 +1.70
+TEST f_ort_rl_test:f_none_rl_test ROUGE-L +0.72 +0.47 +0.97
+TEST f_ort_rl_test:f_none_rl_test human +4.54 +1.98 +6.96
+TEST f_ort_rl_test:f_none_rl_test boxes_vertical_seen +0.80 -3.86 +5.22
+TEST f_ort_rl_test:f_none_rl_test boxes_horizontal_seen +0.28 -2.96 +3.65
+TEST f_ort_rl_test:f_none_rl_test boxes_vertical_unseen +5.57 +0.94 +10.42
+TEST f_ort_rl_test:f_none_rl_test boxes_horizontal_unseen +3.29 -1.05 +7.51
+TEST f_ort_rl_test:f_none_rl_test vsr_held_out -0.28 -9.19 +8.40
+TEST f_ort_rl_test:f_none_rl_test vsr_all -1.55 -3.79 +0.87
+TEST f_signed_c_test:f_ort_test CIDEr-D +0.35 -0.48 +1.13
+TEST f_signed_c_test:f_ort_test METEOR +0.06 -0.13 +0.24
+TEST f_signed_c_test:f_ort_test ROUGE-L +0.17 -0.03 +0.37
+TEST f_signed_c_test:f_ort_test human +1.28 +0.60 +2.02
+TEST f_signed_c_test:f_ort_test boxes_vertical_seen +32.13 +28.56 +35.78
+TEST f_signed_c_test:f_ort_test boxes_horizontal_seen +48.71 +45.47 +51.99
+TEST f_signed_c_test:f_ort_test boxes_vertical_unseen +21.40 +18.23 +24.55
+TEST f_signed_c_test:f_ort_test boxes_horizontal_unseen +42.57 +40.18 +44.94
+TEST f_signed_c_test:f_ort_test vsr_held_out +17.08 +10.36 +23.61
+TEST f_signed_c_test:f_ort_test vsr_all +15.22 +13.57 +16.97
+TEST f_signed_c_test:f_signed_test CIDEr-D -0.14 -0.80 +0.46
+TEST f_signed_c_test:f_signed_test METEOR -0.10 -0.25 +0.04
+TEST f_signed_c_test:f_signed_test ROUGE-L -0.04 -0.20 +0.12
+TEST f_signed_c_test:f_signed_test human +1.09 +0.39 +1.83
+TEST f_signed_c_test:f_signed_test boxes_vertical_seen +29.11 +25.49 +32.66
+TEST f_signed_c_test:f_signed_test boxes_horizontal_seen +48.79 +45.67 +51.75
+TEST f_signed_c_test:f_signed_test boxes_vertical_unseen +23.61 +20.14 +27.07
+TEST f_signed_c_test:f_signed_test boxes_horizontal_unseen +44.55 +41.87 +47.04
+TEST f_signed_c_test:f_signed_test vsr_held_out +11.85 +5.98 +17.95
+TEST f_signed_c_test:f_signed_test vsr_all +15.79 +14.17 +17.56
+TEST f_ort_c_test:f_ort_test CIDEr-D +2.15 +1.42 +2.90
+TEST f_ort_c_test:f_ort_test METEOR -0.02 -0.23 +0.16
+TEST f_ort_c_test:f_ort_test ROUGE-L +0.42 +0.23 +0.60
+TEST f_ort_c_test:f_ort_test human -35.92 -37.94 -33.92
+TEST f_ort_c_test:f_ort_test boxes_vertical_seen -12.54 -16.98 -7.78
+TEST f_ort_c_test:f_ort_test boxes_horizontal_seen +3.21 -0.38 +6.84
+TEST f_ort_c_test:f_ort_test boxes_vertical_unseen -7.24 -10.63 -3.99
+TEST f_ort_c_test:f_ort_test boxes_horizontal_unseen -0.59 -2.97 +1.80
+TEST f_ort_c_test:f_ort_test vsr_held_out +0.00 -5.01 +5.00
+TEST f_ort_c_test:f_ort_test vsr_all -3.41 -4.82 -2.02
+TEST f_signed_c_test:f_ort_c_test CIDEr-D -1.80 -2.63 -0.97
+TEST f_signed_c_test:f_ort_c_test METEOR +0.08 -0.12 +0.28
+TEST f_signed_c_test:f_ort_c_test ROUGE-L -0.24 -0.46 -0.03
+TEST f_signed_c_test:f_ort_c_test human +37.19 +35.20 +39.22
+TEST f_signed_c_test:f_ort_c_test boxes_vertical_seen +44.67 +41.84 +47.48
+TEST f_signed_c_test:f_ort_c_test boxes_horizontal_seen +45.50 +42.99 +47.74
+TEST f_signed_c_test:f_ort_c_test boxes_vertical_unseen +28.64 +25.20 +31.91
+TEST f_signed_c_test:f_ort_c_test boxes_horizontal_unseen +43.16 +40.61 +45.63
+TEST f_signed_c_test:f_ort_c_test vsr_held_out +17.08 +11.11 +22.85
+TEST f_signed_c_test:f_ort_c_test vsr_all +18.63 +16.90 +20.40
+TEST f_signed_test:f_ort_test CIDEr-D +0.49 -0.32 +1.28
+TEST f_signed_test:f_ort_test METEOR +0.16 -0.02 +0.34
+TEST f_signed_test:f_ort_test ROUGE-L +0.21 +0.01 +0.40
+TEST f_signed_test:f_ort_test human +0.19 -0.33 +0.73
+TEST f_signed_test:f_ort_test boxes_vertical_seen +3.02 +0.46 +5.82
+TEST f_signed_test:f_ort_test boxes_horizontal_seen -0.08 -1.75 +1.61
+TEST f_signed_test:f_ort_test boxes_vertical_unseen -2.21 -4.65 +0.19
+TEST f_signed_test:f_ort_test boxes_horizontal_unseen -1.98 -4.79 +0.90
+TEST f_signed_test:f_ort_test vsr_held_out +5.23 -0.26 +10.06
+TEST f_signed_test:f_ort_test vsr_all -0.58 -1.76 +0.59
+TEST f_ort_test:f_none_test CIDEr-D -0.57 -1.69 +0.54
+TEST f_ort_test:f_none_test METEOR +0.04 -0.22 +0.29
+TEST f_ort_test:f_none_test ROUGE-L +0.02 -0.27 +0.29
+TEST f_ort_test:f_none_test human +0.38 -0.40 +1.23
+TEST f_ort_test:f_none_test boxes_vertical_seen -0.87 -4.54 +2.90
+TEST f_ort_test:f_none_test boxes_horizontal_seen +0.04 -1.47 +1.53
+TEST f_ort_test:f_none_test boxes_vertical_unseen +4.90 +1.31 +8.51
+TEST f_ort_test:f_none_test boxes_horizontal_unseen +0.20 -3.68 +4.03
+TEST f_ort_test:f_none_test vsr_held_out -4.13 -9.87 +1.90
+TEST f_ort_test:f_none_test vsr_all +0.81 -0.70 +2.39
+TEST f_signed_c_ensemble:f_ort_ensemble CIDEr-D +1.26 +0.32 +2.22
+TEST f_signed_c_ensemble:f_ort_ensemble METEOR +0.29 +0.07 +0.50
+TEST f_signed_c_ensemble:f_ort_ensemble ROUGE-L +0.05 -0.18 +0.29
+TEST f_signed_c_ensemble:f_ort_ensemble human +32.46 +29.80 +35.28
+TEST f_signed_c_ensemble:f_ort_ensemble boxes_vertical_seen +38.43 +33.89 +43.19
+TEST f_signed_c_ensemble:f_ort_ensemble boxes_horizontal_seen +48.75 +45.10 +52.34
+TEST f_signed_c_ensemble:f_ort_ensemble boxes_vertical_unseen +17.51 +11.87 +23.47
+TEST f_signed_c_ensemble:f_ort_ensemble boxes_horizontal_unseen +44.47 +41.03 +47.87
+TEST f_signed_c_ensemble:f_ort_ensemble vsr_held_out +25.62 +14.75 +35.25
+TEST f_signed_c_ensemble:f_ort_ensemble vsr_all +21.85 +19.13 +24.44
+TEST m_signed_c_test:m_ort_test CIDEr-D +1.61 +0.80 +2.50
+TEST m_signed_c_test:m_ort_test METEOR +0.32 +0.14 +0.52
+TEST m_signed_c_test:m_ort_test ROUGE-L +0.38 +0.16 +0.60
+TEST m_signed_c_test:m_ort_test human -2.45 -3.94 -0.94
+TEST m_signed_c_test:m_ort_test boxes_vertical_seen +33.00 +29.05 +37.29
+TEST m_signed_c_test:m_ort_test boxes_horizontal_seen +46.45 +43.26 +49.56
+TEST m_signed_c_test:m_ort_test boxes_vertical_unseen +25.89 +22.06 +29.56
+TEST m_signed_c_test:m_ort_test boxes_horizontal_unseen +37.85 +35.01 +40.60
+TEST m_signed_c_test:m_ort_test vsr_held_out +13.22 +6.60 +20.28
+TEST m_signed_c_test:m_ort_test vsr_all +12.73 +10.96 +14.59
+TEST m_signed_c_test:m_signed_test CIDEr-D -0.27 -0.99 +0.45
+TEST m_signed_c_test:m_signed_test METEOR -0.06 -0.22 +0.09
+TEST m_signed_c_test:m_signed_test ROUGE-L +0.02 -0.15 +0.20
+TEST m_signed_c_test:m_signed_test human -2.94 -4.36 -1.45
+TEST m_signed_c_test:m_signed_test boxes_vertical_seen +26.36 +22.95 +29.82
+TEST m_signed_c_test:m_signed_test boxes_horizontal_seen +43.48 +40.55 +46.47
+TEST m_signed_c_test:m_signed_test boxes_vertical_unseen +20.19 +16.95 +23.30
+TEST m_signed_c_test:m_signed_test boxes_horizontal_unseen +36.15 +33.10 +39.04
+TEST m_signed_c_test:m_signed_test vsr_held_out +9.37 +3.25 +16.25
+TEST m_signed_c_test:m_signed_test vsr_all +10.08 +8.51 +11.72
+TEST m_signed_c_test:m_signed_t_test CIDEr-D +0.74 +0.05 +1.38
+TEST m_signed_c_test:m_signed_t_test METEOR +0.20 +0.04 +0.34
+TEST m_signed_c_test:m_signed_t_test ROUGE-L +0.18 +0.01 +0.35
+TEST m_signed_c_test:m_signed_t_test human -5.08 -6.44 -3.82
+TEST m_signed_c_test:m_signed_t_test boxes_vertical_seen +0.67 -0.58 +1.90
+TEST m_signed_c_test:m_signed_t_test boxes_horizontal_seen +6.86 +5.48 +8.24
+TEST m_signed_c_test:m_signed_t_test boxes_vertical_unseen +3.02 +1.04 +5.08
+TEST m_signed_c_test:m_signed_t_test boxes_horizontal_unseen +6.30 +4.54 +8.06
+TEST m_signed_c_test:m_signed_t_test vsr_held_out +3.31 -0.00 +7.00
+TEST m_signed_c_test:m_signed_t_test vsr_all +1.02 -0.02 +2.03
+TEST m_signed_c_test:m_discrete_c_test CIDEr-D +0.37 -0.39 +1.13
+TEST m_signed_c_test:m_discrete_c_test METEOR +0.10 -0.06 +0.28
+TEST m_signed_c_test:m_discrete_c_test ROUGE-L +0.05 -0.15 +0.24
+TEST m_signed_c_test:m_discrete_c_test human -0.19 -1.07 +0.72
+TEST m_signed_c_test:m_discrete_c_test boxes_vertical_seen -0.60 -1.39 +0.20
+TEST m_signed_c_test:m_discrete_c_test boxes_horizontal_seen +1.82 +0.86 +2.80
+TEST m_signed_c_test:m_discrete_c_test boxes_vertical_unseen +0.60 -1.17 +2.48
+TEST m_signed_c_test:m_discrete_c_test boxes_horizontal_unseen +6.38 +4.44 +8.34
+TEST m_signed_c_test:m_discrete_c_test vsr_held_out +3.03 -0.54 +6.78
+TEST m_signed_c_test:m_discrete_c_test vsr_all -1.57 -2.56 -0.60
+TEST m_signed_c_test:m_gate_c_test CIDEr-D +1.54 +0.67 +2.44
+TEST m_signed_c_test:m_gate_c_test METEOR +0.39 +0.21 +0.59
+TEST m_signed_c_test:m_gate_c_test ROUGE-L +0.42 +0.20 +0.64
+TEST m_signed_c_test:m_gate_c_test human +3.92 +2.49 +5.43
+TEST m_signed_c_test:m_gate_c_test boxes_vertical_seen +14.49 +11.77 +17.39
+TEST m_signed_c_test:m_gate_c_test boxes_horizontal_seen +43.88 +41.20 +46.45
+TEST m_signed_c_test:m_gate_c_test boxes_vertical_unseen +32.39 +28.97 +36.17
+TEST m_signed_c_test:m_gate_c_test boxes_horizontal_unseen +35.59 +33.13 +37.85
+TEST m_signed_c_test:m_gate_c_test vsr_held_out +12.40 +6.23 +19.01
+TEST m_signed_c_test:m_gate_c_test vsr_all +9.64 +8.08 +11.24
+TEST m_signed_test:m_ort_test CIDEr-D +1.89 +1.09 +2.73
+TEST m_signed_test:m_ort_test METEOR +0.38 +0.19 +0.57
+TEST m_signed_test:m_ort_test ROUGE-L +0.35 +0.14 +0.56
+TEST m_signed_test:m_ort_test human +0.49 -0.14 +1.17
+TEST m_signed_test:m_ort_test boxes_vertical_seen +6.64 +4.15 +9.51
+TEST m_signed_test:m_ort_test boxes_horizontal_seen +2.97 +0.81 +5.05
+TEST m_signed_test:m_ort_test boxes_vertical_unseen +5.70 +3.26 +8.25
+TEST m_signed_test:m_ort_test boxes_horizontal_unseen +1.70 -0.81 +4.29
+TEST m_signed_test:m_ort_test vsr_held_out +3.86 -1.41 +8.79
+TEST m_signed_test:m_ort_test vsr_all +2.65 +1.33 +3.92
+TEST m_signed_test:m_unsigned_test CIDEr-D +0.28 -0.42 +0.98
+TEST m_signed_test:m_unsigned_test METEOR +0.13 -0.03 +0.29
+TEST m_signed_test:m_unsigned_test ROUGE-L +0.03 -0.16 +0.21
+TEST m_signed_test:m_unsigned_test human +0.16 -0.39 +0.69
+TEST m_signed_test:m_unsigned_test boxes_vertical_seen +6.51 +4.52 +8.79
+TEST m_signed_test:m_unsigned_test boxes_horizontal_seen +2.54 +0.86 +4.13
+TEST m_signed_test:m_unsigned_test boxes_vertical_unseen +2.95 +0.79 +5.11
+TEST m_signed_test:m_unsigned_test boxes_horizontal_unseen -0.36 -2.37 +1.79
+TEST m_signed_test:m_unsigned_test vsr_held_out +0.28 -3.39 +3.87
+TEST m_signed_test:m_unsigned_test vsr_all +0.92 -0.06 +1.91
+TEST m_unsigned_test:m_ort_test CIDEr-D +1.61 +0.84 +2.43
+TEST m_unsigned_test:m_ort_test METEOR +0.25 +0.07 +0.43
+TEST m_unsigned_test:m_ort_test ROUGE-L +0.33 +0.12 +0.54
+TEST m_unsigned_test:m_ort_test human +0.33 -0.35 +1.04
+TEST m_unsigned_test:m_ort_test boxes_vertical_seen +0.13 -2.23 +2.69
+TEST m_unsigned_test:m_ort_test boxes_horizontal_seen +0.44 -1.38 +2.21
+TEST m_unsigned_test:m_ort_test boxes_vertical_unseen +2.75 +0.45 +5.18
+TEST m_unsigned_test:m_ort_test boxes_horizontal_unseen +2.06 -0.28 +4.51
+TEST m_unsigned_test:m_ort_test vsr_held_out +3.58 -0.77 +7.84
+TEST m_unsigned_test:m_ort_test vsr_all +1.73 +0.52 +2.93
+TEST m_ort_test:m_none_test CIDEr-D +0.33 -0.47 +1.13
+TEST m_ort_test:m_none_test METEOR +0.04 -0.13 +0.23
+TEST m_ort_test:m_none_test ROUGE-L +0.05 -0.16 +0.25
+TEST m_ort_test:m_none_test human -0.00 -0.60 +0.59
+TEST m_ort_test:m_none_test boxes_vertical_seen +0.87 -1.43 +3.03
+TEST m_ort_test:m_none_test boxes_horizontal_seen -1.55 -3.08 +0.04
+TEST m_ort_test:m_none_test boxes_vertical_unseen -2.68 -5.14 -0.21
+TEST m_ort_test:m_none_test boxes_horizontal_unseen -1.43 -3.60 +0.73
+TEST m_ort_test:m_none_test vsr_held_out -0.28 -4.64 +4.06
+TEST m_ort_test:m_none_test vsr_all -1.48 -2.65 -0.32
+TEST m_ort_c_test:m_ort_test CIDEr-D +1.23 +0.48 +1.97
+TEST m_ort_c_test:m_ort_test METEOR -0.06 -0.23 +0.12
+TEST m_ort_c_test:m_ort_test ROUGE-L +0.09 -0.10 +0.29
+TEST m_ort_c_test:m_ort_test human -33.85 -35.83 -31.90
+TEST m_ort_c_test:m_ort_test boxes_vertical_seen -10.80 -15.23 -6.17
+TEST m_ort_c_test:m_ort_test boxes_horizontal_seen +3.45 +0.00 +6.78
+TEST m_ort_c_test:m_ort_test boxes_vertical_unseen -7.18 -10.61 -3.62
+TEST m_ort_c_test:m_ort_test boxes_horizontal_unseen +2.58 +0.39 +4.73
+TEST m_ort_c_test:m_ort_test vsr_held_out -1.38 -7.05 +3.94
+TEST m_ort_c_test:m_ort_test vsr_all -1.74 -2.99 -0.39
+TEST m_none_c_test:m_none_test CIDEr-D +1.14 +0.41 +1.84
+TEST m_none_c_test:m_none_test METEOR -0.06 -0.24 +0.10
+TEST m_none_c_test:m_none_test ROUGE-L +0.20 +0.01 +0.39
+TEST m_none_c_test:m_none_test human -32.35 -34.26 -30.36
+TEST m_none_c_test:m_none_test boxes_vertical_seen -13.75 -18.21 -8.98
+TEST m_none_c_test:m_none_test boxes_horizontal_seen +0.40 -2.57 +3.35
+TEST m_none_c_test:m_none_test boxes_vertical_unseen -9.12 -12.98 -5.20
+TEST m_none_c_test:m_none_test boxes_horizontal_unseen +0.91 -1.34 +3.10
+TEST m_none_c_test:m_none_test vsr_held_out -4.96 -10.45 +0.27
+TEST m_none_c_test:m_none_test vsr_all -4.03 -5.47 -2.65
+TEST m_unsigned_c_test:m_unsigned_test CIDEr-D +1.02 +0.25 +1.74
+TEST m_unsigned_c_test:m_unsigned_test METEOR -0.03 -0.21 +0.15
+TEST m_unsigned_c_test:m_unsigned_test ROUGE-L +0.21 +0.01 +0.40
+TEST m_unsigned_c_test:m_unsigned_test human -32.35 -34.48 -30.27
+TEST m_unsigned_c_test:m_unsigned_test boxes_vertical_seen -14.08 -17.91 -10.26
+TEST m_unsigned_c_test:m_unsigned_test boxes_horizontal_seen +1.66 -1.34 +4.47
+TEST m_unsigned_c_test:m_unsigned_test boxes_vertical_unseen -9.66 -12.83 -6.40
+TEST m_unsigned_c_test:m_unsigned_test boxes_horizontal_unseen +1.51 -0.63 +3.84
+TEST m_unsigned_c_test:m_unsigned_test vsr_held_out -7.16 -12.43 -1.93
+TEST m_unsigned_c_test:m_unsigned_test vsr_all -5.48 -6.83 -4.16
+TEST check 250 ab324e7f8f96

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this code or these results, please cite them with the data below.
+title: "A study of spatial direction in image captioning: evaluation of signed geometric attention and layout contrast in the object relation transformer: code and results"
+abstract: "Code, printed outputs, result tables and figures of the paper A study of spatial direction in image captioning: evaluation of signed geometric attention and layout contrast in the object relation transformer. The repository contains the Kaggle notebooks, the encoder variants, the training with the counterfactual layout contrast, the tests of direction, the metric study and every number behind the tables and figures."
+type: software
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT
+repository-code: https://github.com/ann29-tdk/spatial-direction-image-captioning
+authors:
+  - family-names: Thakur
+    given-names: Anurag Kumar
+    affiliation: Department of Computer Science and Engineering, Birla Institute of Technology, Mesra, Ranchi, India
+  - family-names: Mehta
+    given-names: Ravishankar
+    affiliation: Department of Computer Science and Engineering, Birla Institute of Technology, Mesra, Ranchi, India
+keywords:
+  - image captioning
+  - object relation transformer
+  - geometric attention
+  - spatial relations
+  - self-critical training
+  - evaluation metrics
